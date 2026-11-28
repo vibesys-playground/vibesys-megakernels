@@ -1,7 +1,7 @@
 # VibeSys megakernels
 
 Artifacts for the blog post
-[Democratizing Megakernels for Any Workload with VibeSys](https://syfi.cs.washington.edu/blog/2026-11-25-megakernels/).
+[Democratizing Megakernels for Any Workload with VibeSys](https://syfi.cs.washington.edu/blog/2026-11-30-megakernels/).
 
 With VibeSys, coding agents wrote a single-launch megakernel for one inference step of seven workloads on three accelerators. This repository has:
 
@@ -72,6 +72,6 @@ The B300 runs used CUDA 13.1 and PyTorch 2.13; the MI350X runs ROCm 7.1 and PyTo
   author       = {Keisuke Kamahori and Garv Ghai and Xikai Meng and Landy Zhong and Yiqi Mei and Shihang Li and Baris Kasikci},
   year         = {2026},
   month        = nov,
-  howpublished = {\url{https://syfi.cs.washington.edu/blog/2026-11-25-megakernels/}}
+  howpublished = {\url{https://syfi.cs.washington.edu/blog/2026-11-30-megakernels/}}
 }
 ```
