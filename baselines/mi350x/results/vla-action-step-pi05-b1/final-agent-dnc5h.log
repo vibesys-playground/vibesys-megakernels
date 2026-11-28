@@ -1,0 +1,2 @@
+vla-action-step-pi05-b1: ok_provisional (15.11x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": 15.11425606858561, "passed": 1, "total": 1}

@@ -1,0 +1,49 @@
+{
+ "mm-csm-comp-c-manc_graph-pdl": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "fi",
+   "mode": "c-manc+graph",
+   "pdl": true
+  },
+  "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused; inductor triton.enable_pdl=True"
+ ],
+ "mm-csm-fa4ops-eager": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "fa4",
+   "ops": "fi",
+   "mode": "eager"
+  },
+  "attn: FA4 CuTe-DSL; GEMV: cuBLAS (fused QKV, gate/up); norm/rope/act: FlashInfer fused kernels"
+ ],
+ "mm-csm-comp-fa4-c-ro": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "fa4",
+   "mode": "c-ro"
+  },
+  "attn: FA4 CuTe-DSL (custom op); GEMV: fused, inductor-chosen; elementwise inductor-fused; cudagraph trees"
+ ],
+ "mm-pi05-comp-c-manc_graph-pdl": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "fa4",
+   "mode": "c-manc+graph",
+   "pdl": true,
+   "kv": "cat"
+  },
+  "attn: FA4 CuTe-DSL varlen (custom op); GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; elementwise inductor-fused; inductor triton.enable_pdl=True"
+ ],
+ "mm-wp-comp-c-manc_graph-pdl": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "fa4",
+   "patch": "gemm",
+   "mode": "c-manc+graph",
+   "pdl": true,
+   "kv": "cat"
+  },
+  "attn: FA4 CuTe-DSL (custom op); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; elementwise inductor-fused; inductor triton.enable_pdl=True"
+ ]
+}

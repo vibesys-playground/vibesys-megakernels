@@ -1,0 +1,16 @@
+dense	stock-eager-pdl0	{"attn": "sdpa-auto"}	eager	0
+dense	stock-graph-pdl0	{"attn": "sdpa-auto"}	graph	0
+dense	stock-cmancg-pdl0	{"attn": "sdpa-auto"}	compile:max-autotune-no-cudagraphs+graph	0
+w8	stock-eager-pdl0	{"quant": "dequant", "attn": "sdpa-auto"}	eager	0
+w8	stock-graph-pdl0	{"quant": "dequant", "attn": "sdpa-auto"}	graph	0
+w8	stock-cmancg-pdl0	{"quant": "dequant", "attn": "sdpa-auto"}	compile:max-autotune-no-cudagraphs+graph	0
+w4	stock-eager-pdl0	{"quant": "dequant", "attn": "sdpa-auto"}	eager	0
+w4	stock-graph-pdl0	{"quant": "dequant", "attn": "sdpa-auto"}	graph	0
+w4	stock-cmancg-pdl0	{"quant": "dequant", "attn": "sdpa-auto"}	compile:max-autotune-no-cudagraphs+graph	0
+moe	stock-eager-pdl0	{"attn": "sdpa-auto"}	eager	0
+moe	stock-graph-pdl0	{"attn": "sdpa-auto"}	graph	0
+moe	stock-cmancg-pdl0	{"attn": "sdpa-auto"}	compile:max-autotune-no-cudagraphs+graph	0
+dense	harness-graph-pdl0	{"builder": true}	graph	0
+w8	harness-graph-pdl0	{"builder": true}	graph	0
+w4	harness-graph-pdl0	{"builder": true}	graph	0
+moe	harness-graph-pdl0	{"builder": true}	graph	0

@@ -1,0 +1,7 @@
+micro dense gemv-dense attn-dense norm-dense
+micro w8 quant-w8 attn-w8 norm-w8
+micro w4 quant-w4
+micro moe moe gemv-moe attn-moe
+opbench opbench-csm csm
+opbench opbench-pi05 pi05
+opbench opbench-wp wp

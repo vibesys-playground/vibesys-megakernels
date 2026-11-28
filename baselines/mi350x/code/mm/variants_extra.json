@@ -1,0 +1,220 @@
+{
+ "mm-csm-compsd-c-default": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "mode": "c-default"
+  },
+  "attn: SDPA default dispatch (opbench: fastest decode attention here); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused"
+ ],
+ "mm-pi05-compref-c-default": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "kv": "cat",
+   "mode": "c-default"
+  },
+  "attn: reference masked attention (BF16 scores; opbench: fastest here), inductor-fused; GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat"
+ ],
+ "mm-wp-compsd-c-default": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "patch": "gemm",
+   "kv": "cat",
+   "mode": "c-default"
+  },
+  "attn: SDPA default dispatch (opbench: fastest here); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat; elementwise: inductor-fused"
+ ],
+ "mm-csm-compsd-c-ro": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "mode": "c-ro"
+  },
+  "attn: SDPA default dispatch (opbench: fastest decode attention here); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused"
+ ],
+ "mm-pi05-compref-c-ro": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "kv": "cat",
+   "mode": "c-ro"
+  },
+  "attn: reference masked attention (BF16 scores; opbench: fastest here), inductor-fused; GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat"
+ ],
+ "mm-wp-compsd-c-ro": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "patch": "gemm",
+   "kv": "cat",
+   "mode": "c-ro"
+  },
+  "attn: SDPA default dispatch (opbench: fastest here); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat; elementwise: inductor-fused"
+ ],
+ "mm-csm-compsd-c-ma": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "mode": "c-ma"
+  },
+  "attn: SDPA default dispatch (opbench: fastest decode attention here); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused"
+ ],
+ "mm-pi05-compref-c-ma": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "kv": "cat",
+   "mode": "c-ma"
+  },
+  "attn: reference masked attention (BF16 scores; opbench: fastest here), inductor-fused; GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat"
+ ],
+ "mm-wp-compsd-c-ma": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "patch": "gemm",
+   "kv": "cat",
+   "mode": "c-ma"
+  },
+  "attn: SDPA default dispatch (opbench: fastest here); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat; elementwise: inductor-fused"
+ ],
+ "mm-csm-compsd-c-manc": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "mode": "c-manc"
+  },
+  "attn: SDPA default dispatch (opbench: fastest decode attention here); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused"
+ ],
+ "mm-pi05-compref-c-manc": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "kv": "cat",
+   "mode": "c-manc"
+  },
+  "attn: reference masked attention (BF16 scores; opbench: fastest here), inductor-fused; GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat"
+ ],
+ "mm-wp-compsd-c-manc": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "patch": "gemm",
+   "kv": "cat",
+   "mode": "c-manc"
+  },
+  "attn: SDPA default dispatch (opbench: fastest here); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat; elementwise: inductor-fused"
+ ],
+ "mm-csm-compsd-c-default_graph": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "mode": "c-default+graph"
+  },
+  "attn: SDPA default dispatch (opbench: fastest decode attention here); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused"
+ ],
+ "mm-pi05-compref-c-default_graph": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "kv": "cat",
+   "mode": "c-default+graph"
+  },
+  "attn: reference masked attention (BF16 scores; opbench: fastest here), inductor-fused; GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat"
+ ],
+ "mm-wp-compsd-c-default_graph": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "patch": "gemm",
+   "kv": "cat",
+   "mode": "c-default+graph"
+  },
+  "attn: SDPA default dispatch (opbench: fastest here); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat; elementwise: inductor-fused"
+ ],
+ "mm-csm-compsd-c-manc_graph": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "mode": "c-manc+graph"
+  },
+  "attn: SDPA default dispatch (opbench: fastest decode attention here); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused"
+ ],
+ "mm-pi05-compref-c-manc_graph": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "kv": "cat",
+   "mode": "c-manc+graph"
+  },
+  "attn: reference masked attention (BF16 scores; opbench: fastest here), inductor-fused; GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat"
+ ],
+ "mm-wp-compsd-c-manc_graph": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "patch": "gemm",
+   "kv": "cat",
+   "mode": "c-manc+graph"
+  },
+  "attn: SDPA default dispatch (opbench: fastest here); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat; elementwise: inductor-fused"
+ ],
+ "mm-csm-aiopssd-eager": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "ops": "aiter",
+   "mode": "eager"
+  },
+  "attn: SDPA default dispatch; GEMV: hipBLASLt (fused QKV, gate/up); norm: AITER rms_norm + fused add+rms_norm; act: AITER silu_and_mul; rope: eager"
+ ],
+ "mm-pi05-aiopsref-eager": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "ops": "aiter",
+   "mode": "eager"
+  },
+  "attn: reference masked attention (BF16 scores); GEMM: hipBLASLt (fused QKV, gate/up); adaRMS mods+time MLP hoisted; act: AITER gelu_tanh_and_mul; rope: eager"
+ ],
+ "mm-wp-bestsd-eager": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "norm": "frms",
+   "patch": "gemm",
+   "mode": "eager"
+  },
+  "attn: SDPA default dispatch; GEMM: hipBLASLt (fused QKV); cond mods hoisted; patchify/unpatchify as GEMM; norm: F.rms_norm; rope: eager"
+ ],
+ "mm-csm-aiopssd-graph": [
+  "tts-frame-step-csm-1b-b1-s128",
+  {
+   "attn": "sdpa-default",
+   "ops": "aiter",
+   "mode": "graph"
+  },
+  "attn: SDPA default dispatch; GEMV: hipBLASLt (fused QKV, gate/up); norm: AITER rms_norm + fused add+rms_norm; act: AITER silu_and_mul; rope: eager"
+ ],
+ "mm-pi05-aiopsref-graph": [
+  "vla-action-step-pi05-b1",
+  {
+   "attn": "ref",
+   "ops": "aiter",
+   "mode": "graph"
+  },
+  "attn: reference masked attention (BF16 scores); GEMM: hipBLASLt (fused QKV, gate/up); adaRMS mods+time MLP hoisted; act: AITER gelu_tanh_and_mul; rope: eager"
+ ],
+ "mm-wp-bestsd-graph": [
+  "world-frame-step-waypoint15-1b-f128",
+  {
+   "attn": "sdpa-default",
+   "norm": "frms",
+   "patch": "gemm",
+   "mode": "graph"
+  },
+  "attn: SDPA default dispatch; GEMM: hipBLASLt (fused QKV); cond mods hoisted; patchify/unpatchify as GEMM; norm: F.rms_norm; rope: eager"
+ ]
+}

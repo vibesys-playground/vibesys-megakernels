@@ -1,0 +1,2 @@
+moe-step-qwen3-30b-a3b-b1-s128: ok_provisional (34.96x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": 34.96470158919582, "passed": 1, "total": 1}

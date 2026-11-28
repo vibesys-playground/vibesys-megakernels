@@ -1,0 +1,2 @@
+dense-step-qwen3-06b-b1-s128: ok_provisional (34.44x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": 34.44413157549886, "passed": 1, "total": 1}

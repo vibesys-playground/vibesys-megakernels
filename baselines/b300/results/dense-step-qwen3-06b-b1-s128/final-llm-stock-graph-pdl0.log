@@ -1,0 +1,2 @@
+dense-step-qwen3-06b-b1-s128: non_megakernel (2.85x GPU-event vs best available baseline)
+{"results": "/root/bl/results/dense-step-qwen3-06b-b1-s128/final-llm-stock-graph-pdl0.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

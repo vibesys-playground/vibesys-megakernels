@@ -1,0 +1,2 @@
+vla-action-step-pi05-b1: non_megakernel (1.20x GPU-event vs best available baseline)
+{"results": "/root/bl/results/vla-action-step-pi05-b1/mm-pi05-stock-eager.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

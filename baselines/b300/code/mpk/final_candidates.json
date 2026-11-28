@@ -1,0 +1,99 @@
+[
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "mpk-native-builder-w128s16",
+  "submission": "/root/bl/mpk/dense/opt/w128s16/submission.py",
+  "kernels": {
+   "engine": "Mirage MPK mpk-branch ed771bd (sm_103 via SM100 task graph)",
+   "model_graph": "Qwen3 dense (upstream Qwen3Builder)",
+   "attention": "MPK paged_attention_sm100 (online_notoken, 1 page)",
+   "linear": "MPK linear_sm100 (+ linear_with_residual)",
+   "norm": "MPK rmsnorm_hopper",
+   "lm_head+argmax": "MPK linear_sm100 + argmax_partial/reduce"
+  },
+  "mode": "MPK persistent kernel (online_notoken one-pass; 128 workers / 16 schedulers)",
+  "pdl": false,
+  "prepacked": true,
+  "check": "strict",
+  "rerun_cmd": "/root/bl/common/bl_eval.sh dense-step-qwen3-06b-b1-s128 /root/bl/mpk/dense/opt/w128s16/submission.py mpk-native-builder-w128s16-r20 20",
+  "note": "best strict; 1.642 ms reps5"
+ },
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "mpk-native-builder",
+  "submission": "/root/bl/mpk/dense/native-builder/submission.py",
+  "kernels": {
+   "engine": "Mirage MPK mpk-branch ed771bd (sm_103 via SM100 task graph)",
+   "model_graph": "Qwen3 dense (upstream Qwen3Builder)",
+   "attention": "MPK paged_attention_sm100 (online_notoken, 1 page)",
+   "linear": "MPK linear_sm100 (+ linear_with_residual)",
+   "norm": "MPK rmsnorm_hopper",
+   "lm_head+argmax": "MPK linear_sm100 + argmax_partial/reduce"
+  },
+  "mode": "MPK persistent kernel (online_notoken one-pass; 128 workers / 80 schedulers)",
+  "pdl": false,
+  "prepacked": true,
+  "check": "strict",
+  "rerun_cmd": "/root/bl/common/bl_eval.sh dense-step-qwen3-06b-b1-s128 /root/bl/mpk/dense/native-builder/submission.py mpk-native-builder-r20 20",
+  "note": "MPK defaults; 1.700 ms bl_eval reps5"
+ },
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "mpk-native-builder-splitk-w128s40",
+  "submission": "/root/bl/mpk/dense/opt/splitk-w128s40/submission.py",
+  "kernels": {
+   "engine": "Mirage MPK mpk-branch ed771bd (sm_103 via SM100 task graph)",
+   "model_graph": "Qwen3 dense (upstream Qwen3Builder)",
+   "attention": "MPK paged_attention_sm100 (online_notoken, 1 page)",
+   "linear": "MPK linear_sm100 + splitk_linear_sm100 (o_proj/down)",
+   "norm": "MPK rmsnorm_hopper",
+   "lm_head+argmax": "MPK linear_sm100 + argmax_partial/reduce"
+  },
+  "mode": "MPK persistent kernel (online_notoken one-pass; 128 workers / 40 schedulers)",
+  "pdl": false,
+  "prepacked": true,
+  "check": "relaxed",
+  "rerun_cmd": "cd /root/harness && flock /root/gpu.lock env PYTHONPATH=/root/harness:/root/bl/mpk/common .venv/bin/python /root/bl/mpk/common/relaxed_eval.py dense-step-qwen3-06b-b1-s128 /root/bl/mpk/dense/opt/splitk-w128s40/submission.py mpk-native-builder-splitk-w128s40-r20 20",
+  "note": "fastest; strict band failed 1/3 trials; 1.407 ms reps5"
+ },
+ {
+  "case": "moe-step-qwen3-30b-a3b-b1-s128",
+  "name": "mpk-native-graph-splitk-w128s40",
+  "submission": "/root/bl/mpk/moe/opt/splitk-w128s40/submission.py",
+  "kernels": {
+   "engine": "Mirage MPK mpk-branch ed771bd (sm_103 via SM100 task graph)",
+   "model_graph": "Qwen3-30B-A3B MoE (upstream demo_30B_A3B graph)",
+   "attention": "MPK paged_attention_sm100 (online_notoken, 1 page)",
+   "linear": "MPK linear_sm100 + splitk_linear_sm100 (o_proj)",
+   "norm": "MPK rmsnorm_hopper",
+   "lm_head+argmax": "MPK linear_sm100 + argmax_partial/reduce",
+   "moe": "MPK moe_topk_softmax + moe_w13/moe_w2 linear + moe_mul_sum_add"
+  },
+  "mode": "MPK persistent kernel (online_notoken one-pass; 128 workers / 40 schedulers)",
+  "pdl": false,
+  "prepacked": true,
+  "check": "strict",
+  "rerun_cmd": "/root/bl/common/bl_eval.sh moe-step-qwen3-30b-a3b-b1-s128 /root/bl/mpk/moe/opt/splitk-w128s40/submission.py mpk-native-graph-splitk-w128s40-r20 20",
+  "note": "best; 5.161 ms reps5; strict band is wide for this case (see REPORT)"
+ },
+ {
+  "case": "moe-step-qwen3-30b-a3b-b1-s128",
+  "name": "mpk-native-graph",
+  "submission": "/root/bl/mpk/moe/native-graph/submission.py",
+  "kernels": {
+   "engine": "Mirage MPK mpk-branch ed771bd (sm_103 via SM100 task graph)",
+   "model_graph": "Qwen3-30B-A3B MoE (upstream demo_30B_A3B graph)",
+   "attention": "MPK paged_attention_sm100 (online_notoken, 1 page)",
+   "linear": "MPK linear_sm100 (+ linear_with_residual)",
+   "norm": "MPK rmsnorm_hopper",
+   "lm_head+argmax": "MPK linear_sm100 + argmax_partial/reduce",
+   "moe": "MPK moe_topk_softmax + moe_w13/moe_w2 linear + moe_mul_sum_add"
+  },
+  "mode": "MPK persistent kernel (online_notoken one-pass; 128 workers / 80 schedulers)",
+  "pdl": false,
+  "prepacked": true,
+  "check": "strict",
+  "rerun_cmd": "/root/bl/common/bl_eval.sh moe-step-qwen3-30b-a3b-b1-s128 /root/bl/mpk/moe/native-graph/submission.py mpk-native-graph-r20 20",
+  "note": "MPK defaults; 5.289 ms bl_eval reps5"
+ }
+]

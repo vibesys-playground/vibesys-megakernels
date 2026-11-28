@@ -1,0 +1,53 @@
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "eager-bf16-scores(ref)", "us": 27.75, "host_loop_us": 78.05, "max_err": 0.002741605043411255, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "sdpa-default", "us": 7.99, "host_loop_us": 20.36, "max_err": 0.0018193721771240234, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "sdpa-math", "us": 49.36, "host_loop_us": 148.2, "max_err": 0.0009700655937194824, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "sdpa-efficient", "us": 15.1, "host_loop_us": 44.34, "max_err": 0.0018193721771240234, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "sdpa-flash", "us": 15.17, "host_loop_us": 46.31, "max_err": 0.0018193721771240234, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "flash:ck", "us": 9.95, "host_loop_us": 46.43, "max_err": 0.001568615436553955, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "flash:aiter-tri", "us": 9.66, "host_loop_us": 84.58, "max_err": 0.0018193721771240234, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "flash:fa2-tri", "us": 12.24, "host_loop_us": 102.46, "max_err": 0.0018193721771240234, "note": ""}
+{"case": "csm", "slot": "backbone attn decode 1x129 32/8 d64", "backend": "flex_attention(compiled)", "us": 15.12, "host_loop_us": 63.07, "max_err": 0.001568615436553955, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "eager-bf16-scores(ref)", "us": 24.82, "host_loop_us": 79.16, "max_err": 0.004647254943847656, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "sdpa-default", "us": 3.98, "host_loop_us": 20.75, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "sdpa-math", "us": 42.05, "host_loop_us": 146.3, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "sdpa-efficient", "us": 10.5, "host_loop_us": 45.11, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "sdpa-flash", "us": 11.01, "host_loop_us": 47.56, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "flash:ck", "us": 8.27, "host_loop_us": 44.86, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "flash:aiter-tri", "us": 8.53, "host_loop_us": 84.89, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "flash:fa2-tri", "us": 8.7, "host_loop_us": 104.68, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)", "backend": "flex_attention(compiled)", "us": 24.51, "host_loop_us": 93.33, "max_err": 0.0031000375747680664, "note": ""}
+{"case": "csm", "slot": "backbone qkv gemv 1x3072x2048", "backend": "hipblaslt(torch.bfloat16)", "us": 8.23, "host_loop_us": 14.93, "max_err": 0.007758378982543945, "note": ""}
+{"case": "csm", "slot": "backbone qkv gemv 1x3072x2048", "backend": "rocblas(torch.bfloat16)", "us": 6.47, "host_loop_us": 14.54, "max_err": 0.007758378982543945, "note": ""}
+{"case": "csm", "slot": "backbone qkv gemv 1x3072x2048", "backend": "aiter.tgemm", "us": 8.19, "host_loop_us": 18.58, "max_err": 0.007758378982543945, "note": ""}
+{"case": "csm", "slot": "backbone qkv gemv 1x3072x2048", "backend": "aiter.triton.gemm_a16w16", "us": 13.59, "host_loop_us": 30.27, "max_err": 0.007758378982543945, "note": ""}
+{"case": "csm", "slot": "backbone qkv gemv 1x3072x2048", "backend": "inductor-max-autotune", "us": 3.26, "host_loop_us": 18.41, "max_err": 0.007758378982543945, "note": ""}
+{"case": "csm", "slot": "backbone gate/up gemv 1x16384x2048", "backend": "hipblaslt(torch.bfloat16)", "us": 12.88, "host_loop_us": 15.12, "max_err": 0.009962081909179688, "note": ""}
+{"case": "csm", "slot": "backbone gate/up gemv 1x16384x2048", "backend": "rocblas(torch.bfloat16)", "us": 12.83, "host_loop_us": 15.22, "max_err": 0.009962081909179688, "note": ""}
+{"case": "csm", "slot": "backbone gate/up gemv 1x16384x2048", "backend": "aiter.tgemm", "us": 12.81, "host_loop_us": 18.95, "max_err": 0.009962081909179688, "note": ""}
+{"case": "csm", "slot": "backbone gate/up gemv 1x16384x2048", "backend": "aiter.triton.gemm_a16w16", "us": 19.59, "host_loop_us": 30.88, "max_err": 0.009962081909179688, "note": ""}
+{"case": "csm", "slot": "backbone gate/up gemv 1x16384x2048", "backend": "inductor-max-autotune", "us": 10.88, "host_loop_us": 19.41, "max_err": 0.009962081909179688, "note": ""}
+{"case": "csm", "slot": "backbone down gemv 1x2048x8192", "backend": "hipblaslt(torch.bfloat16)", "us": 13.48, "host_loop_us": 15.54, "max_err": 0.0077817440032958984, "note": ""}
+{"case": "csm", "slot": "backbone down gemv 1x2048x8192", "backend": "rocblas(torch.bfloat16)", "us": 18.19, "host_loop_us": 18.89, "max_err": 0.0077817440032958984, "note": ""}
+{"case": "csm", "slot": "backbone down gemv 1x2048x8192", "backend": "aiter.tgemm", "us": 13.45, "host_loop_us": 18.82, "max_err": 0.0077817440032958984, "note": ""}
+{"case": "csm", "slot": "backbone down gemv 1x2048x8192", "backend": "aiter.triton.gemm_a16w16", "us": 53.49, "host_loop_us": 54.06, "max_err": 0.0077817440032958984, "note": ""}
+{"case": "csm", "slot": "backbone down gemv 1x2048x8192", "backend": "inductor-max-autotune", "us": 4.36, "host_loop_us": 18.34, "max_err": 0.0077817440032958984, "note": ""}
+{"case": "csm", "slot": "depth gate/up gemv 1x16384x1024", "backend": "hipblaslt(torch.bfloat16)", "us": 8.66, "host_loop_us": 14.93, "max_err": 0.007812023162841797, "note": ""}
+{"case": "csm", "slot": "depth gate/up gemv 1x16384x1024", "backend": "rocblas(torch.bfloat16)", "us": 8.45, "host_loop_us": 14.27, "max_err": 0.007812023162841797, "note": ""}
+{"case": "csm", "slot": "depth gate/up gemv 1x16384x1024", "backend": "aiter.tgemm", "us": 8.45, "host_loop_us": 18.71, "max_err": 0.007812023162841797, "note": ""}
+{"case": "csm", "slot": "depth gate/up gemv 1x16384x1024", "backend": "aiter.triton.gemm_a16w16", "us": 9.64, "host_loop_us": 32.22, "max_err": 0.007812023162841797, "note": ""}
+{"case": "csm", "slot": "depth gate/up gemv 1x16384x1024", "backend": "inductor-max-autotune", "us": 3.9, "host_loop_us": 17.55, "max_err": 0.007812023162841797, "note": ""}
+{"case": "csm", "slot": "depth down gemv 1x1024x8192", "backend": "hipblaslt(torch.bfloat16)", "us": 8.68, "host_loop_us": 17.06, "max_err": 0.0077669620513916016, "note": ""}
+{"case": "csm", "slot": "depth down gemv 1x1024x8192", "backend": "rocblas(torch.bfloat16)", "us": 8.67, "host_loop_us": 16.13, "max_err": 0.0077669620513916016, "note": ""}
+{"case": "csm", "slot": "depth down gemv 1x1024x8192", "backend": "aiter.tgemm", "us": 8.51, "host_loop_us": 19.69, "max_err": 0.0077669620513916016, "note": ""}
+{"case": "csm", "slot": "depth down gemv 1x1024x8192", "backend": "aiter.triton.gemm_a16w16", "us": 48.84, "host_loop_us": 49.22, "max_err": 0.0077669620513916016, "note": ""}
+{"case": "csm", "slot": "depth down gemv 1x1024x8192", "backend": "inductor-max-autotune", "us": 3.6, "host_loop_us": 18.62, "max_err": 0.0077669620513916016, "note": ""}
+{"case": "csm", "slot": "codebook head gemv 1x2051x1024 (x@W)", "backend": "hipblaslt(torch.bfloat16)", "us": 6.1, "host_loop_us": 14.12, "max_err": 0.00775456428527832, "note": ""}
+{"case": "csm", "slot": "codebook head gemv 1x2051x1024 (x@W)", "backend": "rocblas(torch.bfloat16)", "us": 6.17, "host_loop_us": 14.8, "max_err": 0.00775456428527832, "note": ""}
+{"case": "csm", "slot": "codebook head gemv 1x2051x1024 (x@W)", "backend": "inductor-max-autotune", "us": 6.14, "host_loop_us": 25.87, "max_err": 0.00775456428527832, "note": ""}
+{"case": "csm", "slot": "rmsnorm 1x2048", "backend": "eager", "us": 18.37, "host_loop_us": 42.73, "max_err": 0.012202739715576172, "note": ""}
+{"case": "csm", "slot": "rmsnorm 1x2048", "backend": "torch.compile", "us": 2.68, "host_loop_us": 20.21, "max_err": 0.007734537124633789, "note": ""}
+{"case": "csm", "slot": "rmsnorm 1x2048", "backend": "aiter.rms_norm", "us": 2.34, "host_loop_us": 17.46, "max_err": 0.007734537124633789, "note": ""}
+{"case": "csm", "slot": "rmsnorm 1x2048", "backend": "F.rms_norm", "us": 3.59, "host_loop_us": 6.46, "max_err": 0.007734537124633789, "note": ""}
+{"case": "csm", "slot": "silu_and_mul 1x8192", "backend": "eager", "us": 4.98, "host_loop_us": 12.51, "max_err": 0.021659374237060547, "note": ""}
+{"case": "csm", "slot": "silu_and_mul 1x8192", "backend": "torch.compile", "us": 2.34, "host_loop_us": 18.04, "max_err": 0.014911651611328125, "note": ""}
+{"case": "csm", "slot": "silu_and_mul 1x8192", "backend": "aiter.silu_and_mul", "us": 2.42, "host_loop_us": 18.03, "max_err": 0.014911651611328125, "note": ""}

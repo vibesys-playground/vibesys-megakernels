@@ -1,0 +1,16 @@
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-stock-eager/submission.py dense-stock-eager 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-stock-graph/submission.py dense-stock-graph 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-stock-cmancg/submission.py dense-stock-cmancg 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-harness-graph/submission.py dense-harness-graph 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-stock-eager/submission.py moe-stock-eager 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-stock-graph/submission.py moe-stock-graph 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-stock-cmancg/submission.py moe-stock-cmancg 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-harness-graph/submission.py moe-harness-graph 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-stock-eager/submission.py w8-stock-eager 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-stock-graph/submission.py w8-stock-graph 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-stock-cmancg/submission.py w8-stock-cmancg 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-harness-graph/submission.py w8-harness-graph 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-stock-eager/submission.py w4-stock-eager 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-stock-graph/submission.py w4-stock-graph 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-stock-cmancg/submission.py w4-stock-cmancg 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-harness-graph/submission.py w4-harness-graph 20

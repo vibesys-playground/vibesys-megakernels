@@ -1,0 +1,2 @@
+tts-frame-step-csm-1b-b1-s128: ok_provisional (21.05x GPU-event vs best available baseline)
+{"results": "/root/bl/results/tts-frame-step-csm-1b-b1-s128/final-agent-dnc5h.jsonl", "provisional_geomean_speedup": 21.05255205300365, "passed": 1, "total": 1}

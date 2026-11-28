@@ -1,0 +1,28 @@
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+[rank0]:[W1126 13:30:37.048823023 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank0]:[W1126 14:15:14.163885183 NeuronLogging.h:103] Warning: [Neuron] [ERROR] [torch_neuronx/csrc/core/compilation/CompilationCache.cpp:962] Compilation error CompilationCacheKey= {key=4c35b973a7860b7b96da75763eedb45e6929e41332810e0a51e83b75999b156e, platform=trn2, lnc=2, compiler_args=--model-type transformer --auto-cast=none -O3, optimization_level=-O2, source=TORCH_COMPILE, persistent_key=362f78892be289599a630d1b7b95f448} error= Command failed (neuronx-cc compilation) with exit code 70: 2026-11-26T14:15:14Z [F137] neuronx-cc was forcibly killed - This most commonly occurs due to insufficient system memory. Using a smaller data type, dimensions, batch size, or a larger instance type may help.
+  (function log)
+[rank0]:[W1126 14:15:14.312217978 NeuronLogging.h:103] Warning: [Neuron] [ERROR] [torch_neuronx/csrc/core/utils/CPUFallbackExecutor.cpp:57] CPU fallback failed for 'model_default' failed: No CPU implementation found for operation: model_default
+Exception raised from ExecuteOperationOnCpu at torch_neuronx/csrc/core/utils/CPUFallbackExecutor.cpp:108 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7f34d999c74d in /opt/venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0xca (0x7f34d99288d3 in /opt/venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #2: at::neuron::CPUFallbackExecutor::ExecuteOperationOnCpu(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<at::Tensor, std::allocator<at::Tensor> > const&, std::vector<at::Tensor, std::allocator<at::Tensor> > const&, at::neuron::OperationContext const*) + 0xc06 (0x7f34b0313de6 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #3: at::neuron::CPUFallbackExecutor::ExecuteCpuFallbackImpl(at::neuron::OperationContext*) + 0x5f5 (0x7f34b0314ab5 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #4: at::neuron::CPUFallbackExecutor::ExecuteCpuFallback(at::neuron::OperationContext*) + 0x2b2 (0x7f34b03151e2 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #5: at::neuron::ErrorRecovery::ExecuteCpuFallback(at::neuron::OperationContext*) + 0x19 (0x7f34b03070b9 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #6: at::neuron::ErrorRecovery::AttemptCompilableRecovery(at::neuron::OperationContext*) + 0x12e (0x7f34b030793e in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #7: at::neuron::ErrorRecovery::AttemptRecovery(at::neuron::OperationContext*, torch_neuronx::CompilationRuntimeException const&) + 0x5d (0x7f34b03079bd in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #8: at::neuron::ErrorHandler::HandleOperationError(at::neuron::OperationContext*, torch_neuronx::CompilationRuntimeException const&) + 0x474 (0x7f34b0301474 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #9: void at::neuron::StreamImpl::HandleErrorWithCleanup<torch_neuronx::CompilationRuntimeException>(at::neuron::OperationContext*, torch_neuronx::CompilationRuntimeException const&) + 0xa0 (0x7f34b02f75f0 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #10: at::neuron::OperationExecutionEngine::HandleFailedCompilation(at::neuron::OperationContext*, at::neuron::StreamImpl*) + 0xfe (0x7f34b031ad5e in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #11: at::neuron::OperationExecutionEngine::DispatchAsyncExecutionTask(at::neuron::OperationContext*) + 0x33f (0x7f34b032217f in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #12: <unknown function> + 0x4a84328 (0x7f34b0322328 in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #13: at::neuron::ForEachStreamImpl(signed char, std::function<bool (at::neuron::StreamImpl*)> const&) + 0x3f (0x7f34b02e8dff in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #14: at::neuron::OperationExecutionEngine::RuntimeWorker() + 0x13b (0x7f34b031ebeb in /opt/venv/lib/python3.12/site-packages/torch_neuronx/_C.so)
+frame #15: <unknown function> + 0xf5ef9 (0x7f34d9747ef9 in /usr/lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #16: <unknown function> + 0xa3dba (0x7f34f0c25dba in /usr/lib/x86_64-linux-gnu/libc.so.6)
+frame #17: __clone + 0x44 (0x7f34f0cb9394 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+  (function log)
+Warning: stream drain failed (NeuronWatchdog::stop): Compilation failed for cache key '4c35b973a7860b7b96da75763eedb45e6929e41332810e0a51e83b75999b156e': Command failed (neuronx-cc compilation) with exit code 70: 2026-11-26T14:15:14Z [F137] neuronx-cc was forcibly killed - This most commonly occurs due to insufficient system memory. Using a smaller data type, dimensions, batch size, or a larger instance type may help.
+

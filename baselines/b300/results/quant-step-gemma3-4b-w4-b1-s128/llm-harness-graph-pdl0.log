@@ -1,0 +1,2 @@
+quant-step-gemma3-4b-w4-b1-s128: non_megakernel (1.10x GPU-event vs best available baseline)
+{"results": "/root/bl/results/quant-step-gemma3-4b-w4-b1-s128/llm-harness-graph-pdl0.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

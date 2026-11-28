@@ -1,0 +1,2 @@
+world-frame-step-waypoint15-1b-f128: ok_provisional (11.55x GPU-event vs best available baseline)
+{"results": "/root/bl/results/world-frame-step-waypoint15-1b-f128/final-agent-dnc5h.jsonl", "provisional_geomean_speedup": 11.548332847754203, "passed": 1, "total": 1}

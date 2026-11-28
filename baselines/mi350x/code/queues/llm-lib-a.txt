@@ -1,0 +1,8 @@
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-lib-graph/submission.py dense-lib-graph 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-lib-cmancg/submission.py dense-lib-cmancg 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-lib-cro/submission.py dense-lib-cro 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-lib-cma/submission.py dense-lib-cma 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-ck-graph/submission.py dense-ck-graph 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-ck-cmancg/submission.py dense-ck-cmancg 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-ck-cro/submission.py dense-ck-cro 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-ck-cma/submission.py dense-ck-cma 20

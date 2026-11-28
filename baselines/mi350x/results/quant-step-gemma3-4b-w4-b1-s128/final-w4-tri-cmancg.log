@@ -1,0 +1,2 @@
+quant-step-gemma3-4b-w4-b1-s128: non_megakernel (12.19x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

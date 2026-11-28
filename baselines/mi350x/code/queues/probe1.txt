@@ -1,0 +1,1 @@
+py moe_probe <campaign-dir>/kbl/env/moe_probe.py

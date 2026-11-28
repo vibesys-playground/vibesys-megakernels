@@ -1,0 +1,2 @@
+quant-step-gemma3-4b-w4-b1-s128: ok_provisional (27.68x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": 27.683796352462796, "passed": 1, "total": 1}

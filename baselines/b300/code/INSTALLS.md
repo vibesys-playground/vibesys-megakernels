@@ -1,0 +1,3 @@
+- (mpk) mirage mpk branch (HEAD at clone time) built from source in separate venv /root/bl/mpk/venv with the same torch 2.13.0+cu130 wheel + rustup toolchain in /root/.cargo; NOT installed into /root/harness/.venv (imported via sys.path)
+flash-attn-4 4.0.0b41 (+quack-kernels 0.6.5, torch-c-dlpack-ext 0.1.5) | mm agent | FA4 CuTe-DSL attention backend for csm/pi05/waypoint | torch stays 2.13.0+cu130
+- (llm) flashinfer-python 0.7.6 (+cuda-bindings 13.5.0, nvidia-cudnn-frontend 1.33.0, cuda-tile 1.8.1, ninja) into /root/harness/.venv; no flashinfer-cubin (no 0.7.6 wheel; cubins download on demand); torch stays 2.13.0+cu130; needed by the _gemma builder and attention/norm/GEMV backends

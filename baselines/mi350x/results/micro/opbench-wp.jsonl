@@ -1,0 +1,42 @@
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "eager-bf16-scores(ref)", "us": 855.36, "host_loop_us": 855.41, "max_err": 0.0008247643709182739, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "sdpa-default", "us": 163.02, "host_loop_us": 163.28, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "sdpa-math", "us": 1398.05, "host_loop_us": 1395.01, "max_err": 0.00024408847093582153, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "sdpa-efficient", "us": 203.24, "host_loop_us": 203.3, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "sdpa-flash", "us": 204.51, "host_loop_us": 204.2, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "flash:ck", "us": 182.66, "host_loop_us": 183.08, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "flash:aiter-tri", "us": 170.72, "host_loop_us": 171.35, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "flash:fa2-tri", "us": 298.1, "host_loop_us": 299.74, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "attn 512x8192 32/16 d64 (all layers)", "backend": "flex_attention(compiled)", "us": 331.68, "host_loop_us": 331.86, "max_err": 0.00033029913902282715, "note": ""}
+{"case": "waypoint", "slot": "qkv 512x4096x2048", "backend": "hipblaslt(torch.bfloat16)", "us": 22.95, "host_loop_us": 22.54, "max_err": 0.015461444854736328, "note": ""}
+{"case": "waypoint", "slot": "qkv 512x4096x2048", "backend": "rocblas(torch.bfloat16)", "us": 21.11, "host_loop_us": 20.64, "max_err": 0.015461444854736328, "note": ""}
+{"case": "waypoint", "slot": "qkv 512x4096x2048", "backend": "aiter.tgemm", "us": 22.84, "host_loop_us": 23.46, "max_err": 0.015461444854736328, "note": ""}
+{"case": "waypoint", "slot": "qkv 512x4096x2048", "backend": "aiter.triton.gemm_a16w16", "us": 65.04, "host_loop_us": 65.59, "max_err": 0.015461444854736328, "note": ""}
+{"case": "waypoint", "slot": "qkv 512x4096x2048", "backend": "inductor-max-autotune", "us": 21.17, "host_loop_us": 20.18, "max_err": 0.015461444854736328, "note": ""}
+{"case": "waypoint", "slot": "o_proj 512x2048x2048", "backend": "hipblaslt(torch.bfloat16)", "us": 12.48, "host_loop_us": 16.7, "max_err": 0.015307426452636719, "note": ""}
+{"case": "waypoint", "slot": "o_proj 512x2048x2048", "backend": "rocblas(torch.bfloat16)", "us": 12.3, "host_loop_us": 16.21, "max_err": 0.015307426452636719, "note": ""}
+{"case": "waypoint", "slot": "o_proj 512x2048x2048", "backend": "aiter.tgemm", "us": 12.15, "host_loop_us": 19.66, "max_err": 0.015307426452636719, "note": ""}
+{"case": "waypoint", "slot": "o_proj 512x2048x2048", "backend": "aiter.triton.gemm_a16w16", "us": 60.31, "host_loop_us": 60.66, "max_err": 0.015307426452636719, "note": ""}
+{"case": "waypoint", "slot": "o_proj 512x2048x2048", "backend": "inductor-max-autotune", "us": 13.88, "host_loop_us": 19.01, "max_err": 0.015307426452636719, "note": ""}
+{"case": "waypoint", "slot": "fc1 512x8192x2048", "backend": "hipblaslt(torch.bfloat16)", "us": 26.64, "host_loop_us": 25.2, "max_err": 0.015563488006591797, "note": ""}
+{"case": "waypoint", "slot": "fc1 512x8192x2048", "backend": "rocblas(torch.bfloat16)", "us": 26.31, "host_loop_us": 24.71, "max_err": 0.015563488006591797, "note": ""}
+{"case": "waypoint", "slot": "fc1 512x8192x2048", "backend": "aiter.tgemm", "us": 26.53, "host_loop_us": 24.74, "max_err": 0.015563488006591797, "note": ""}
+{"case": "waypoint", "slot": "fc1 512x8192x2048", "backend": "aiter.triton.gemm_a16w16", "us": 68.8, "host_loop_us": 69.4, "max_err": 0.015563488006591797, "note": ""}
+{"case": "waypoint", "slot": "fc1 512x8192x2048", "backend": "inductor-max-autotune", "us": 27.47, "host_loop_us": 33.56, "max_err": 0.015563488006591797, "note": ""}
+{"case": "waypoint", "slot": "fc2 512x2048x8192", "backend": "hipblaslt(torch.bfloat16)", "us": 37.9, "host_loop_us": 35.46, "max_err": 0.015440940856933594, "note": ""}
+{"case": "waypoint", "slot": "fc2 512x2048x8192", "backend": "rocblas(torch.bfloat16)", "us": 69.81, "host_loop_us": 69.87, "max_err": 0.015440940856933594, "note": ""}
+{"case": "waypoint", "slot": "fc2 512x2048x8192", "backend": "aiter.tgemm", "us": 38.2, "host_loop_us": 35.43, "max_err": 0.015440940856933594, "note": ""}
+{"case": "waypoint", "slot": "fc2 512x2048x8192", "backend": "aiter.triton.gemm_a16w16", "us": 243.81, "host_loop_us": 244.22, "max_err": 0.015440940856933594, "note": ""}
+{"case": "waypoint", "slot": "fc2 512x2048x8192", "backend": "inductor-max-autotune", "us": 38.55, "host_loop_us": 35.95, "max_err": 0.015440940856933594, "note": ""}
+{"case": "waypoint", "slot": "cond mod 1x6144x2048 (per pass)", "backend": "hipblaslt(torch.bfloat16)", "us": 8.97, "host_loop_us": 18.38, "max_err": 0.007793426513671875, "note": ""}
+{"case": "waypoint", "slot": "cond mod 1x6144x2048 (per pass)", "backend": "rocblas(torch.bfloat16)", "us": 7.87, "host_loop_us": 16.7, "max_err": 0.007793426513671875, "note": ""}
+{"case": "waypoint", "slot": "cond mod 1x6144x2048 (per pass)", "backend": "aiter.tgemm", "us": 9.19, "host_loop_us": 20.81, "max_err": 0.007793426513671875, "note": ""}
+{"case": "waypoint", "slot": "cond mod 1x6144x2048 (per pass)", "backend": "aiter.triton.gemm_a16w16", "us": 16.22, "host_loop_us": 32.61, "max_err": 0.007793426513671875, "note": ""}
+{"case": "waypoint", "slot": "cond mod 1x6144x2048 (per pass)", "backend": "inductor-max-autotune", "us": 4.11, "host_loop_us": 18.99, "max_err": 0.007793426513671875, "note": ""}
+{"case": "waypoint", "slot": "rms (no weight) 512x2048", "backend": "eager", "us": 29.66, "host_loop_us": 43.9, "max_err": 0.015079021453857422, "note": ""}
+{"case": "waypoint", "slot": "rms (no weight) 512x2048", "backend": "torch.compile", "us": 3.04, "host_loop_us": 18.35, "max_err": 0.015079021453857422, "note": ""}
+{"case": "waypoint", "slot": "rms (no weight) 512x2048", "backend": "aiter.rms_norm", "us": 3.13, "host_loop_us": 18.0, "max_err": 0.015079021453857422, "note": ""}
+{"case": "waypoint", "slot": "rms (no weight) 512x2048", "backend": "F.rms_norm", "us": 3.86, "host_loop_us": 6.28, "max_err": 0.015079021453857422, "note": ""}
+{"case": "waypoint", "slot": "per-head rms (no weight) 16384x64", "backend": "eager", "us": 31.62, "host_loop_us": 41.19, "max_err": 0.015418529510498047, "note": ""}
+{"case": "waypoint", "slot": "per-head rms (no weight) 16384x64", "backend": "torch.compile", "us": 2.46, "host_loop_us": 18.82, "max_err": 0.015418529510498047, "note": ""}
+{"case": "waypoint", "slot": "per-head rms (no weight) 16384x64", "backend": "aiter.rms_norm", "us": 5.71, "host_loop_us": 18.11, "max_err": 0.015418529510498047, "note": ""}
+{"case": "waypoint", "slot": "per-head rms (no weight) 16384x64", "backend": "F.rms_norm", "us": 13.36, "host_loop_us": 13.28, "max_err": 0.015418529510498047, "note": ""}

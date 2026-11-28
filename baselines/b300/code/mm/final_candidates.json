@@ -1,0 +1,281 @@
+[
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-stock-eager",
+  "submission": "/root/bl/mm/variants/mm-csm-stock-eager/submission.py",
+  "kernels": "attn: SDPA default dispatch (enable_gqa); GEMV: cuBLAS (separate q/k/v, gate/up); norm/rope/act: eager torch",
+  "mode": "eager",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-stock-graph",
+  "submission": "/root/bl/mm/variants/mm-csm-stock-graph/submission.py",
+  "kernels": "attn: SDPA default dispatch (enable_gqa); GEMV: cuBLAS (separate q/k/v, gate/up); norm/rope/act: eager torch",
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-fiops-eager",
+  "submission": "/root/bl/mm/variants/mm-csm-fiops-eager/submission.py",
+  "kernels": "attn: FlashInfer single_decode; GEMV: cuBLAS (fused QKV, fused gate/up); norm: FlashInfer rmsnorm + fused_add_rmsnorm; rope: FlashInfer apply_rope_with_cos_sin_cache; act: FlashInfer silu_and_mul",
+  "mode": "eager",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-fiops-graph",
+  "submission": "/root/bl/mm/variants/mm-csm-fiops-graph/submission.py",
+  "kernels": "attn: FlashInfer single_decode; GEMV: cuBLAS (fused QKV, fused gate/up); norm: FlashInfer rmsnorm + fused_add_rmsnorm; rope: FlashInfer apply_rope_with_cos_sin_cache; act: FlashInfer silu_and_mul",
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-fiops-graph-pdl",
+  "submission": "/root/bl/mm/variants/mm-csm-fiops-graph-pdl/submission.py",
+  "kernels": "attn: FlashInfer single_decode; GEMV: cuBLAS (fused QKV, fused gate/up); norm: FlashInfer rmsnorm + fused_add_rmsnorm; rope: FlashInfer apply_rope_with_cos_sin_cache; act: FlashInfer silu_and_mul",
+  "mode": "graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-default",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-default/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen (cuBLAS or Triton); norm/rope/act: inductor-fused",
+  "mode": "c-default",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-ro",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-ro/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen (cuBLAS or Triton); norm/rope/act: inductor-fused",
+  "mode": "c-ro",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-ma",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-ma/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen (cuBLAS or Triton); norm/rope/act: inductor-fused",
+  "mode": "c-ma",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-manc",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-manc/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen (cuBLAS or Triton); norm/rope/act: inductor-fused",
+  "mode": "c-manc",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-default_graph",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-default_graph/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen (cuBLAS or Triton); norm/rope/act: inductor-fused",
+  "mode": "c-default+graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-manc_graph",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-manc_graph/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen (cuBLAS or Triton); norm/rope/act: inductor-fused",
+  "mode": "c-manc+graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "tts-frame-step-csm-1b-b1-s128",
+  "name": "mm-csm-comp-c-manc_graph-pdl",
+  "submission": "/root/bl/mm/variants/mm-csm-comp-c-manc_graph-pdl/submission.py",
+  "kernels": "attn: FlashInfer single_decode (custom op); GEMV: fused QKV/gate-up, inductor-chosen; norm/rope/act: inductor-fused; inductor triton.enable_pdl=True",
+  "mode": "c-manc+graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-stock-eager",
+  "submission": "/root/bl/mm/variants/mm-pi05-stock-eager/submission.py",
+  "kernels": "attn: SDPA default dispatch with bool mask; GEMM: cuBLAS (separate q/k/v, gate/up); adaRMS mods per step; norm/rope/act: eager torch",
+  "mode": "eager",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-stock-graph",
+  "submission": "/root/bl/mm/variants/mm-pi05-stock-graph/submission.py",
+  "kernels": "attn: SDPA default dispatch with bool mask; GEMM: cuBLAS (separate q/k/v, gate/up); adaRMS mods per step; norm/rope/act: eager torch",
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-fiops-eager",
+  "submission": "/root/bl/mm/variants/mm-pi05-fiops-eager/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (keys compacted, seqused_k); GEMM: cuBLAS (fused QKV, gate/up); adaRMS mods+time MLP hoisted (batched over 10 steps); rope: FlashInfer cos/sin cache; act: FlashInfer gelu_tanh_and_mul",
+  "mode": "eager",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-fiops-graph",
+  "submission": "/root/bl/mm/variants/mm-pi05-fiops-graph/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (keys compacted, seqused_k); GEMM: cuBLAS (fused QKV, gate/up); adaRMS mods+time MLP hoisted (batched over 10 steps); rope: FlashInfer cos/sin cache; act: FlashInfer gelu_tanh_and_mul",
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-fiops-graph-pdl",
+  "submission": "/root/bl/mm/variants/mm-pi05-fiops-graph-pdl/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (keys compacted, seqused_k); GEMM: cuBLAS (fused QKV, gate/up); adaRMS mods+time MLP hoisted (batched over 10 steps); rope: FlashInfer cos/sin cache; act: FlashInfer gelu_tanh_and_mul",
+  "mode": "graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-comp-c-ro",
+  "submission": "/root/bl/mm/variants/mm-pi05-comp-c-ro/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (custom op); GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-ro",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-comp-c-ma",
+  "submission": "/root/bl/mm/variants/mm-pi05-comp-c-ma/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (custom op); GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-ma",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-comp-c-default_graph",
+  "submission": "/root/bl/mm/variants/mm-pi05-comp-c-default_graph/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (custom op); GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-default+graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-comp-c-manc_graph",
+  "submission": "/root/bl/mm/variants/mm-pi05-comp-c-manc_graph/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (custom op); GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-manc+graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "vla-action-step-pi05-b1",
+  "name": "mm-pi05-comp-c-manc_graph-pdl",
+  "submission": "/root/bl/mm/variants/mm-pi05-comp-c-manc_graph-pdl/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL varlen (custom op); GEMM: fused QKV/gate-up, inductor-chosen; adaRMS mods hoisted; elementwise inductor-fused; inductor triton.enable_pdl=True",
+  "mode": "c-manc+graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-stock-eager",
+  "submission": "/root/bl/mm/variants/mm-wp-stock-eager/submission.py",
+  "kernels": "attn: SDPA default dispatch (enable_gqa) over [visible slots; own] K/V; GEMM: cuBLAS (separate q/k/v); cond mods per pass; patchify: cuDNN conv; norm/rope: eager torch",
+  "mode": "eager",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-stock-graph",
+  "submission": "/root/bl/mm/variants/mm-wp-stock-graph/submission.py",
+  "kernels": "attn: SDPA default dispatch (enable_gqa) over [visible slots; own] K/V; GEMM: cuBLAS (separate q/k/v); cond mods per pass; patchify: cuDNN conv; norm/rope: eager torch",
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-best-eager",
+  "submission": "/root/bl/mm/variants/mm-wp-best-eager/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL; GEMM: cuBLAS (fused QKV); cond mods hoisted (one bmm for 5 passes); patchify/unpatchify as cuBLAS GEMM; norm: F.rms_norm; rope: eager",
+  "mode": "eager",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-best-graph",
+  "submission": "/root/bl/mm/variants/mm-wp-best-graph/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL; GEMM: cuBLAS (fused QKV); cond mods hoisted (one bmm for 5 passes); patchify/unpatchify as cuBLAS GEMM; norm: F.rms_norm; rope: eager",
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-comp-c-ro",
+  "submission": "/root/bl/mm/variants/mm-wp-comp-c-ro/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL (custom op); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-ro",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-comp-c-ma",
+  "submission": "/root/bl/mm/variants/mm-wp-comp-c-ma/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL (custom op); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-ma",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-comp-c-default_graph",
+  "submission": "/root/bl/mm/variants/mm-wp-comp-c-default_graph/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL (custom op); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-default+graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-comp-c-manc_graph",
+  "submission": "/root/bl/mm/variants/mm-wp-comp-c-manc_graph/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL (custom op); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; K/V by torch.cat (functional); elementwise: inductor-fused",
+  "mode": "c-manc+graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "world-frame-step-waypoint15-1b-f128",
+  "name": "mm-wp-comp-c-manc_graph-pdl",
+  "submission": "/root/bl/mm/variants/mm-wp-comp-c-manc_graph-pdl/submission.py",
+  "kernels": "attn: FA4 CuTe-DSL (custom op); GEMM: fused QKV, inductor-chosen; cond mods hoisted; patch GEMMs; elementwise inductor-fused; inductor triton.enable_pdl=True",
+  "mode": "c-manc+graph",
+  "pdl": true,
+  "prepacked": true
+ }
+]

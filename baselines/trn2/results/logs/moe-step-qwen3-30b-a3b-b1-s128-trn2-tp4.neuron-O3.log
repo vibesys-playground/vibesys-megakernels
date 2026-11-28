@@ -1,0 +1,72 @@
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+[rank2]:[W1126 08:36:56.608282878 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank1]:[W1126 08:36:56.608282803 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank3]:[W1126 08:36:56.609171027 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank0]:[W1126 08:36:56.609687605 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+/opt/venv/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:2762: UserWarning: Dynamo detected a call to a `functools.lru_cache`-wrapped function at 'cpp_backend.py:59'. Dynamo ignores the cache wrapper and directly traces the wrapped function. Silent incorrectness is only a *potential* risk, not something we have observed. Enable TORCH_LOGS=+dynamo for a DEBUG stack trace.
+
+This call originates from:
+  File "/opt/venv/lib/python3.12/site-packages/torch_neuronx/distributed/cpp_backend.py", line 59, in _lower_all_reduce_torch_mlir
+    kernel = get_all_reduce_kernel(coalesced=coalesced)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  torch._dynamo.utils.warn_once(msg)
+/opt/venv/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:2762: UserWarning: Dynamo detected a call to a `functools.lru_cache`-wrapped function at 'cpp_backend.py:59'. Dynamo ignores the cache wrapper and directly traces the wrapped function. Silent incorrectness is only a *potential* risk, not something we have observed. Enable TORCH_LOGS=+dynamo for a DEBUG stack trace.
+
+This call originates from:
+  File "/opt/venv/lib/python3.12/site-packages/torch_neuronx/distributed/cpp_backend.py", line 59, in _lower_all_reduce_torch_mlir
+    kernel = get_all_reduce_kernel(coalesced=coalesced)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  torch._dynamo.utils.warn_once(msg)
+/opt/venv/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:2762: UserWarning: Dynamo detected a call to a `functools.lru_cache`-wrapped function at 'cpp_backend.py:59'. Dynamo ignores the cache wrapper and directly traces the wrapped function. Silent incorrectness is only a *potential* risk, not something we have observed. Enable TORCH_LOGS=+dynamo for a DEBUG stack trace.
+
+This call originates from:
+  File "/opt/venv/lib/python3.12/site-packages/torch_neuronx/distributed/cpp_backend.py", line 59, in _lower_all_reduce_torch_mlir
+    kernel = get_all_reduce_kernel(coalesced=coalesced)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  torch._dynamo.utils.warn_once(msg)
+/opt/venv/lib/python3.12/site-packages/torch/_dynamo/variables/functions.py:2762: UserWarning: Dynamo detected a call to a `functools.lru_cache`-wrapped function at 'cpp_backend.py:59'. Dynamo ignores the cache wrapper and directly traces the wrapped function. Silent incorrectness is only a *potential* risk, not something we have observed. Enable TORCH_LOGS=+dynamo for a DEBUG stack trace.
+
+This call originates from:
+  File "/opt/venv/lib/python3.12/site-packages/torch_neuronx/distributed/cpp_backend.py", line 59, in _lower_all_reduce_torch_mlir
+    kernel = get_all_reduce_kernel(coalesced=coalesced)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  torch._dynamo.utils.warn_once(msg)
+[rank1]:W1126 08:39:37.830000 20 torch/_dynamo/convert_frame.py:2008] [3/8] torch._dynamo hit config.recompile_limit (8)
+[rank1]:W1126 08:39:37.830000 20 torch/_dynamo/convert_frame.py:2008] [3/8]    function: 'linear' (<harness>/megabench/baselines_neuron.py:59)
+[rank1]:W1126 08:39:37.830000 20 torch/_dynamo/convert_frame.py:2008] [3/8]    last reason: 3/7: tensor 'x' size mismatch at index 1. expected 1024, actual 2048
+[rank1]:W1126 08:39:37.830000 20 torch/_dynamo/convert_frame.py:2008] [3/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank1]:W1126 08:39:37.830000 20 torch/_dynamo/convert_frame.py:2008] [3/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[rank0]:W1126 08:39:37.831000 19 torch/_dynamo/convert_frame.py:2008] [3/8] torch._dynamo hit config.recompile_limit (8)
+[rank0]:W1126 08:39:37.831000 19 torch/_dynamo/convert_frame.py:2008] [3/8]    function: 'linear' (<harness>/megabench/baselines_neuron.py:59)
+[rank0]:W1126 08:39:37.831000 19 torch/_dynamo/convert_frame.py:2008] [3/8]    last reason: 3/7: tensor 'x' size mismatch at index 1. expected 1024, actual 2048
+[rank0]:W1126 08:39:37.831000 19 torch/_dynamo/convert_frame.py:2008] [3/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank0]:W1126 08:39:37.831000 19 torch/_dynamo/convert_frame.py:2008] [3/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[rank2]:W1126 08:39:37.831000 21 torch/_dynamo/convert_frame.py:2008] [3/8] torch._dynamo hit config.recompile_limit (8)
+[rank2]:W1126 08:39:37.831000 21 torch/_dynamo/convert_frame.py:2008] [3/8]    function: 'linear' (<harness>/megabench/baselines_neuron.py:59)
+[rank2]:W1126 08:39:37.831000 21 torch/_dynamo/convert_frame.py:2008] [3/8]    last reason: 3/7: tensor 'x' size mismatch at index 1. expected 1024, actual 2048
+[rank2]:W1126 08:39:37.831000 21 torch/_dynamo/convert_frame.py:2008] [3/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank2]:W1126 08:39:37.831000 21 torch/_dynamo/convert_frame.py:2008] [3/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[rank3]:W1126 08:39:37.831000 22 torch/_dynamo/convert_frame.py:2008] [3/8] torch._dynamo hit config.recompile_limit (8)
+[rank3]:W1126 08:39:37.831000 22 torch/_dynamo/convert_frame.py:2008] [3/8]    function: 'linear' (<harness>/megabench/baselines_neuron.py:59)
+[rank3]:W1126 08:39:37.831000 22 torch/_dynamo/convert_frame.py:2008] [3/8]    last reason: 3/7: tensor 'x' size mismatch at index 1. expected 1024, actual 2048
+[rank3]:W1126 08:39:37.831000 22 torch/_dynamo/convert_frame.py:2008] [3/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank3]:W1126 08:39:37.831000 22 torch/_dynamo/convert_frame.py:2008] [3/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+USDT:2026-11-26 08:57:02 20:20 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-26 08:57:02 21:21 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-26 08:57:02 22:22 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-26 08:57:02 19:19 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-26 08:57:03 22:22 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-26 08:57:03 21:21 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-26 08:57:03 20:20 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-26 08:57:04 19:19 SyncActivityProfilerHandler.cpp:46] profiler_stop

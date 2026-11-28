@@ -1,0 +1,10 @@
+<campaign-dir>/runs/run1/dense-step-qwen3-06b-b1-s128/trusted/megabench/tasks/gemma.py:95: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:40.)
+  "tokens" if _prefill(case) else "token": torch.randint(
+[aiter] merge tuned file under model_configs/ and configs/ <campaign-dir>/kbl/env/site/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:<campaign-dir>/kbl/env/site/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ <campaign-dir>/kbl/env/site/aiter/configs/a8w8_blockscale_tuned_gemm.csv:<campaign-dir>/kbl/env/site/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ <campaign-dir>/kbl/env/site/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:<campaign-dir>/kbl/env/site/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under <campaign-dir>/kbl/env/jit/module_aiter_enum.so
+[aiter] import [mha_fwd_bf16_nbias_nmask_nlse_ndropout] under <campaign-dir>/kbl/env/jit/mha_fwd_bf16_nbias_nmask_nlse_ndropout.so
+[aiter] type hints mismatch, override to --> mha_fwd(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor, dropout_p: float | typing.SupportsIndex, softmax_scale: float | typing.SupportsIndex, is_causal: bool, window_size_left: int | typing.SupportsIndex, window_size_right: int | typing.SupportsIndex, return_softmax_lse: bool, return_dropout_randval: bool, cu_seqlens_q: Optional[torch.Tensor] = None, cu_seqlens_kv: Optional[torch.Tensor] = None, out: Optional[torch.Tensor] = None, bias: Optional[torch.Tensor] = None, alibi_slopes: Optional[torch.Tensor] = None, gen: Optional[torch.Generator] = None) -> List[torch.Tensor]
+[aiter] import [module_rmsnorm] under <campaign-dir>/kbl/env/jit/module_rmsnorm.so
+[aiter] type hints mismatch, override to --> rmsnorm2d_fwd(input: torch.Tensor, weight: torch.Tensor, epsilon: float | typing.SupportsIndex, use_model_sensitive_rmsnorm: int | typing.SupportsIndex = 0) -> torch.Tensor

@@ -1,0 +1,9 @@
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-tri-graph/submission.py moe-tri-graph 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-tri-cmancg/submission.py moe-tri-cmancg 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-tri-cro/submission.py moe-tri-cro 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-tri-cma/submission.py moe-tri-cma 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-aiter-graph/submission.py moe-aiter-graph 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-aiter-cmancg/submission.py moe-aiter-cmancg 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-aiter-cro/submission.py moe-aiter-cro 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-aiter-cma/submission.py moe-aiter-cma 20
+micro moe2 moe

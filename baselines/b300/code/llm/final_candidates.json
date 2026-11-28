@@ -1,0 +1,205 @@
+[
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "llm-bestc-cmancg-pdl1",
+  "submission": "/root/bl/llm/subs/dense/bestc-cmancg-pdl1/submission.py",
+  "kernels": {
+   "fuse": true,
+   "attn": "fi",
+   "gemv": "fi-cute-dsl"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "llm-bestc-cro-pdl1",
+  "submission": "/root/bl/llm/subs/dense/bestc-cro-pdl1/submission.py",
+  "kernels": {
+   "fuse": true,
+   "attn": "fi",
+   "gemv": "fi-cute-dsl"
+  },
+  "mode": "compile:reduce-overhead",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "llm-best-graph-pdl1",
+  "submission": "/root/bl/llm/subs/dense/best-graph-pdl1/submission.py",
+  "kernels": {
+   "fuse": true,
+   "norm": "fi",
+   "attn": "fi",
+   "gemv": "fi-cute-dsl"
+  },
+  "mode": "graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "dense-step-qwen3-06b-b1-s128",
+  "name": "llm-stock-cmancg-pdl0",
+  "submission": "/root/bl/llm/subs/dense/stock-cmancg-pdl0/submission.py",
+  "kernels": {
+   "attn": "sdpa-auto"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "quant-step-gemma3-4b-w8-b1-s128",
+  "name": "llm-bestc-cmancg-pdl1",
+  "submission": "/root/bl/llm/subs/w8/bestc-cmancg-pdl1/submission.py",
+  "kernels": {
+   "quant": "triton",
+   "attn": "fi"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": true,
+  "prepacked": false
+ },
+ {
+  "case": "quant-step-gemma3-4b-w8-b1-s128",
+  "name": "llm-bestc-cro-pdl1",
+  "submission": "/root/bl/llm/subs/w8/bestc-cro-pdl1/submission.py",
+  "kernels": {
+   "quant": "triton",
+   "attn": "fi"
+  },
+  "mode": "compile:reduce-overhead",
+  "pdl": true,
+  "prepacked": false
+ },
+ {
+  "case": "quant-step-gemma3-4b-w8-b1-s128",
+  "name": "llm-best-graph-pdl0",
+  "submission": "/root/bl/llm/subs/w8/best-graph-pdl0/submission.py",
+  "kernels": {
+   "quant": "triton",
+   "attn": "fi",
+   "norm": "fi"
+  },
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "quant-step-gemma3-4b-w8-b1-s128",
+  "name": "llm-stock-cmancg-pdl0",
+  "submission": "/root/bl/llm/subs/w8/stock-cmancg-pdl0/submission.py",
+  "kernels": {
+   "quant": "dequant",
+   "attn": "sdpa-auto"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "quant-step-gemma3-4b-w4-b1-s128",
+  "name": "llm-bestc-cmancg-pdl1",
+  "submission": "/root/bl/llm/subs/w4/bestc-cmancg-pdl1/submission.py",
+  "kernels": {
+   "quant": "int4pack",
+   "attn": "fi"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "quant-step-gemma3-4b-w4-b1-s128",
+  "name": "llm-bestc-cro-pdl1",
+  "submission": "/root/bl/llm/subs/w4/bestc-cro-pdl1/submission.py",
+  "kernels": {
+   "quant": "int4pack",
+   "attn": "fi"
+  },
+  "mode": "compile:reduce-overhead",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "quant-step-gemma3-4b-w4-b1-s128",
+  "name": "llm-best-graph-pdl0",
+  "submission": "/root/bl/llm/subs/w4/best-graph-pdl0/submission.py",
+  "kernels": {
+   "quant": "int4pack",
+   "attn": "fi",
+   "norm": "fi"
+  },
+  "mode": "graph",
+  "pdl": false,
+  "prepacked": true
+ },
+ {
+  "case": "quant-step-gemma3-4b-w4-b1-s128",
+  "name": "llm-stock-cmancg-pdl0",
+  "submission": "/root/bl/llm/subs/w4/stock-cmancg-pdl0/submission.py",
+  "kernels": {
+   "quant": "dequant",
+   "attn": "sdpa-auto"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "moe-step-qwen3-30b-a3b-b1-s128",
+  "name": "llm-stock-cmancg-pdl0",
+  "submission": "/root/bl/llm/subs/moe/stock-cmancg-pdl0/submission.py",
+  "kernels": {
+   "attn": "sdpa-auto"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": false,
+  "prepacked": false
+ },
+ {
+  "case": "moe-step-qwen3-30b-a3b-b1-s128",
+  "name": "llm-bestg-cmancg-pdl1",
+  "submission": "/root/bl/llm/subs/moe/bestg-cmancg-pdl1/submission.py",
+  "kernels": {
+   "fuse": true,
+   "attn": "fi",
+   "gemv": "fi-cute-dsl",
+   "moe": "gather"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "moe-step-qwen3-30b-a3b-b1-s128",
+  "name": "llm-bestc-cmancg-pdl1",
+  "submission": "/root/bl/llm/subs/moe/bestc-cmancg-pdl1/submission.py",
+  "kernels": {
+   "fuse": true,
+   "attn": "fi",
+   "moe": "triton",
+   "gemv": "fi-cute-dsl"
+  },
+  "mode": "compile:max-autotune-no-cudagraphs+graph",
+  "pdl": true,
+  "prepacked": true
+ },
+ {
+  "case": "moe-step-qwen3-30b-a3b-b1-s128",
+  "name": "llm-best-graph-pdl1",
+  "submission": "/root/bl/llm/subs/moe/best-graph-pdl1/submission.py",
+  "kernels": {
+   "fuse": true,
+   "norm": "fi",
+   "attn": "fi",
+   "moe": "triton",
+   "gemv": "fi-cute-dsl"
+  },
+  "mode": "graph",
+  "pdl": true,
+  "prepacked": true
+ }
+]

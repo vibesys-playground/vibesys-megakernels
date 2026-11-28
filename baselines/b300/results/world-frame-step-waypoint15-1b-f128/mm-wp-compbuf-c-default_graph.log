@@ -1,0 +1,2 @@
+world-frame-step-waypoint15-1b-f128: non_megakernel (4.50x GPU-event vs best available baseline)
+{"results": "/root/bl/results/world-frame-step-waypoint15-1b-f128/mm-wp-comp-c-default_graph.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

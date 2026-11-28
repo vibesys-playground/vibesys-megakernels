@@ -1,0 +1,2 @@
+dense-step-qwen3-06b-b1-s128: non_megakernel (2.32x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

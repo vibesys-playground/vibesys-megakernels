@@ -1,0 +1,70 @@
+2026-11-27T22:59:04-06:00 dense-step-qwen3-06b-b1-s128 eager start
+2026-11-27T22:59:15-06:00 dense-step-qwen3-06b-b1-s128 eager end rc=0
+2026-11-27T22:59:15-06:00 dense-step-qwen3-06b-b1-s128 inductor start
+2026-11-27T23:01:21-06:00 dense-step-qwen3-06b-b1-s128 inductor end rc=0
+2026-11-27T23:01:21-06:00 dense-step-qwen3-06b-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:14:57-06:00 moe-step-qwen3-30b-a3b-b1-s128 eager start
+2026-11-27T23:15:16-06:00 moe-step-qwen3-30b-a3b-b1-s128 eager end rc=0
+2026-11-27T23:15:16-06:00 moe-step-qwen3-30b-a3b-b1-s128 inductor start
+2026-11-27T23:15:42-06:00 moe-step-qwen3-30b-a3b-b1-s128 inductor end rc=0
+2026-11-27T23:15:42-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:16:12-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:16:12-06:00 moe-step-qwen3-30b-a3b-b1-s128 reduce-overhead start
+2026-11-27T23:16:35-06:00 dense-step-qwen3-06b-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:16:35-06:00 dense-step-qwen3-06b-b1-s128 reduce-overhead start
+2026-11-27T23:16:37-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune start
+2026-11-27T23:16:37-06:00 moe-step-qwen3-30b-a3b-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:17:10-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune end rc=0
+2026-11-27T23:17:26-06:00 quant-step-gemma3-4b-w4-b1-s128 eager start
+2026-11-27T23:17:39-06:00 quant-step-gemma3-4b-w4-b1-s128 eager end rc=0
+2026-11-27T23:17:39-06:00 quant-step-gemma3-4b-w4-b1-s128 inductor start
+2026-11-27T23:18:44-06:00 dense-step-qwen3-06b-b1-s128 max-autotune start
+2026-11-27T23:18:44-06:00 dense-step-qwen3-06b-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:18:47-06:00 quant-step-gemma3-4b-w4-b1-s128 inductor end rc=0
+2026-11-27T23:18:47-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:33:47-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:33:47-06:00 quant-step-gemma3-4b-w4-b1-s128 reduce-overhead start
+2026-11-27T23:35:01-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune start
+2026-11-27T23:35:01-06:00 quant-step-gemma3-4b-w4-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:36:16-06:00 dense-step-qwen3-06b-b1-s128 max-autotune end rc=0
+2026-11-27T23:36:33-06:00 quant-step-gemma3-4b-w8-b1-s128 eager start
+2026-11-27T23:36:51-06:00 quant-step-gemma3-4b-w8-b1-s128 eager end rc=0
+2026-11-27T23:36:51-06:00 quant-step-gemma3-4b-w8-b1-s128 inductor start
+2026-11-27T23:38:14-06:00 quant-step-gemma3-4b-w8-b1-s128 inductor end rc=0
+2026-11-27T23:38:14-06:00 quant-step-gemma3-4b-w8-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:49:21-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune end rc=0
+2026-11-27T23:52:52-06:00 tts-frame-step-csm-1b-b1-s128 eager start
+2026-11-27T23:53:14-06:00 tts-frame-step-csm-1b-b1-s128 eager end rc=0
+2026-11-27T23:53:14-06:00 tts-frame-step-csm-1b-b1-s128 inductor start
+2026-11-27T23:53:51-06:00 tts-frame-step-csm-1b-b1-s128 inductor end rc=0
+2026-11-27T23:53:51-06:00 tts-frame-step-csm-1b-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:56:04-06:00 tts-frame-step-csm-1b-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:56:04-06:00 tts-frame-step-csm-1b-b1-s128 reduce-overhead start
+2026-11-27T23:56:46-06:00 tts-frame-step-csm-1b-b1-s128 max-autotune start
+2026-11-27T23:56:46-06:00 tts-frame-step-csm-1b-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:56:53-06:00 quant-step-gemma3-4b-w8-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:56:53-06:00 quant-step-gemma3-4b-w8-b1-s128 reduce-overhead start
+2026-11-27T23:58:04-06:00 quant-step-gemma3-4b-w8-b1-s128 max-autotune start
+2026-11-27T23:58:04-06:00 quant-step-gemma3-4b-w8-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:59:08-06:00 tts-frame-step-csm-1b-b1-s128 max-autotune end rc=0
+2026-11-27T23:59:25-06:00 world-frame-step-waypoint15-1b-f128 eager start
+2026-11-28T00:00:12-06:00 world-frame-step-waypoint15-1b-f128 eager end rc=0
+2026-11-28T00:00:12-06:00 world-frame-step-waypoint15-1b-f128 inductor start
+2026-11-28T00:03:18-06:00 world-frame-step-waypoint15-1b-f128 inductor end rc=0
+2026-11-28T00:03:18-06:00 world-frame-step-waypoint15-1b-f128 max-autotune-no-cudagraphs start
+2026-11-28T00:10:22-06:00 world-frame-step-waypoint15-1b-f128 max-autotune-no-cudagraphs end rc=0
+2026-11-28T00:10:22-06:00 world-frame-step-waypoint15-1b-f128 reduce-overhead start
+2026-11-28T00:11:45-06:00 quant-step-gemma3-4b-w8-b1-s128 max-autotune end rc=0
+2026-11-28T00:13:25-06:00 world-frame-step-waypoint15-1b-f128 max-autotune start
+2026-11-28T00:13:25-06:00 world-frame-step-waypoint15-1b-f128 reduce-overhead end rc=0
+2026-11-28T00:19:04-06:00 vla-action-step-pi05-b1 eager start
+2026-11-28T00:19:29-06:00 vla-action-step-pi05-b1 eager end rc=0
+2026-11-28T00:19:29-06:00 vla-action-step-pi05-b1 inductor start
+2026-11-28T00:20:33-06:00 world-frame-step-waypoint15-1b-f128 max-autotune end rc=0
+2026-11-28T00:23:30-06:00 vla-action-step-pi05-b1 inductor end rc=0
+2026-11-28T00:23:30-06:00 vla-action-step-pi05-b1 max-autotune-no-cudagraphs start
+2026-11-28T00:30:52-06:00 vla-action-step-pi05-b1 max-autotune-no-cudagraphs end rc=0
+2026-11-28T00:30:52-06:00 vla-action-step-pi05-b1 reduce-overhead start
+2026-11-28T00:34:51-06:00 vla-action-step-pi05-b1 max-autotune start
+2026-11-28T00:34:51-06:00 vla-action-step-pi05-b1 reduce-overhead end rc=0
+2026-11-28T00:42:40-06:00 vla-action-step-pi05-b1 max-autotune end rc=0

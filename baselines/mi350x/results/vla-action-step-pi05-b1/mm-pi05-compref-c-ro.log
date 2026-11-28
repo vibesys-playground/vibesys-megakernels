@@ -1,0 +1,2 @@
+vla-action-step-pi05-b1: non_megakernel (5.95x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

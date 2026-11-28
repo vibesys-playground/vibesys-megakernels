@@ -1,0 +1,2 @@
+<campaign-dir>/runs/run1/dense-step-qwen3-06b-b1-s128/trusted/megabench/tasks/gemma.py:95: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:40.)
+  "tokens" if _prefill(case) else "token": torch.randint(

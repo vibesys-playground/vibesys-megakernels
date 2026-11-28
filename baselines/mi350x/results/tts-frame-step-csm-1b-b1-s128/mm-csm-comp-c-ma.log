@@ -1,0 +1,2 @@
+tts-frame-step-csm-1b-b1-s128: non_megakernel (13.12x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

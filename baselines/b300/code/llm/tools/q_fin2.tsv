@@ -1,0 +1,5 @@
+w8	bestc-cmancg-pdl1	{"quant": "triton", "attn": "fi"}	compile:max-autotune-no-cudagraphs+graph	1
+spec	bestc-cmancg-pdl1	{"fuse": true, "attn": "fi-prefill-fa2", "gemv": "fi-cute-dsl"}	compile:max-autotune-no-cudagraphs+graph	1
+w4	bestc-cmancg-pdl1	{"quant": "int4pack", "attn": "fi"}	compile:max-autotune-no-cudagraphs+graph	1
+moe	bestc-cmancg-pdl1	{"fuse": true, "attn": "fi", "moe": "triton", "gemv": "fi-cute-dsl"}	compile:max-autotune-no-cudagraphs+graph	1
+dense	bestc-cro-pdl1	{"fuse": true, "attn": "fi", "gemv": "fi-cute-dsl"}	compile:reduce-overhead	1

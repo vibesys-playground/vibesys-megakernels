@@ -1,0 +1,2 @@
+tts-frame-step-csm-1b-b1-s128: non_megakernel (15.36x GPU-event vs best available baseline)
+{"results": "/root/bl/results/tts-frame-step-csm-1b-b1-s128/final-mm-csm-comp-c-manc_graph.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

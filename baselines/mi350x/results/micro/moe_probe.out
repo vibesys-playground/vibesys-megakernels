@@ -1,0 +1,33 @@
+df: Filesystem      Size  Used Avail Use% Mounted on
+df: /dev/vdb         50G  389M   50G   1% /tmp
+df: /dev/vdb         50G  389M   50G   1% /tmp
+[aiter] merge tuned file under model_configs/ and configs/ <campaign-dir>/kbl/env/site/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:<campaign-dir>/kbl/env/site/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ <campaign-dir>/kbl/env/site/aiter/configs/a8w8_blockscale_tuned_gemm.csv:<campaign-dir>/kbl/env/site/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ <campaign-dir>/kbl/env/site/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:<campaign-dir>/kbl/env/site/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under <campaign-dir>/kbl/env/jit/module_aiter_enum.so
+<campaign-dir>/kbl/env/moe_probe.py:8: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:40.)
+  xm = torch.randn(1, H, device=dev, dtype=torch.bfloat16)
+[aiter] [fused_moe] using 2stage default for (256, 16, 2048, 768, 128, 8, 'ActivationType.Silu', 'torch.bfloat16', 'torch.bfloat16', 'torch.bfloat16', 'QuantType.No', True, False) 
+[aiter] import [module_moe_sorting] under <campaign-dir>/kbl/env/jit/module_moe_sorting.so
+[aiter] type hints mismatch, override to --> moe_sorting_fwd(topk_ids: torch.Tensor, topk_weights: torch.Tensor, sorted_token_ids: torch.Tensor, sorted_weights: torch.Tensor, sorted_expert_ids: torch.Tensor, num_valid_ids: torch.Tensor, moe_buf: torch.Tensor, num_experts: int | typing.SupportsIndex, unit_size: int | typing.SupportsIndex, local_expert_mask: Optional[torch.Tensor] = None, num_local_tokens: Optional[torch.Tensor] = None, dispatch_policy: int | typing.SupportsIndex = 0) -> None
+[aiter] import [module_moe_ck2stages_b16_b16_preshuffle_off_b16_silu_no_mulWeightStage2] under <campaign-dir>/kbl/env/jit/module_moe_ck2stages_b16_b16_preshuffle_off_b16_silu_no_mulWeightStage2.so
+[aiter] type hints mismatch, override to --> ck_moe_stage1(hidden_states: torch.Tensor, w1: torch.Tensor, w2: torch.Tensor, sorted_token_ids: torch.Tensor, sorted_expert_ids: torch.Tensor, num_valid_ids: torch.Tensor, out: torch.Tensor, topk: int | typing.SupportsIndex, kernelName: str = None, w1_scale: Optional[torch.Tensor] = None, a1_scale: Optional[torch.Tensor] = None, block_m: int | Optional[typing.SupportsIndex] = 32, sorted_weights: Optional[torch.Tensor] = None, quant_type: int | typing.SupportsIndex = 0, activation: int | typing.SupportsIndex = 0) -> None
+[aiter] type hints mismatch, override to --> ck_moe_stage2(inter_states: torch.Tensor, w1: torch.Tensor, w2: torch.Tensor, sorted_token_ids: torch.Tensor, sorted_expert_ids: torch.Tensor, num_valid_ids: torch.Tensor, out: torch.Tensor, topk: int | typing.SupportsIndex, kernelName: str = None, w2_scale: Optional[torch.Tensor] = None, a2_scale: Optional[torch.Tensor] = None, block_m: int | Optional[typing.SupportsIndex] = 32, sorted_weights: Optional[torch.Tensor] = None, quant_type: int | typing.SupportsIndex = 0, activation: int | typing.SupportsIndex = 0) -> None
+[aiter] start build [module_moe_ck2stages_b16_b16_preshuffle_on_b16_silu_no_mulWeightStage2] under <campaign-dir>/kbl/env/jit/build/module_moe_ck2stages_b16_b16_preshuffle_on_b16_silu_no_mulWeightStage2
+call={} order=gu weighted=True rel_err=1.405e+00
+call={} order=gu weighted=False rel_err=1.010e+00
+call={} order=ug weighted=True rel_err=1.392e+00
+call={} order=ug weighted=False rel_err=1.009e+00
+call={'activation': None} order=gu weighted=True rel_err=1.405e+00
+call={'activation': None} order=gu weighted=False rel_err=1.010e+00
+call={'activation': None} order=ug weighted=True rel_err=1.392e+00
+call={'activation': None} order=ug weighted=False rel_err=1.009e+00
+out norm 9.414006233215332 ref norm 9.7534761428833
+[aiter] [32mfinish build [module_moe_ck2stages_b16_b16_preshuffle_on_b16_silu_no_mulWeightStage2], cost 83.3s [0m
+[aiter] import [module_moe_ck2stages_b16_b16_preshuffle_on_b16_silu_no_mulWeightStage2] under <campaign-dir>/kbl/env/jit/module_moe_ck2stages_b16_b16_preshuffle_on_b16_silu_no_mulWeightStage2.so
+shuffled(16, 16) order=gu rel_err=4.151e-03
+shuffled(16, 16) order=ug rel_err=7.712e-01
+shuffled(32, 16) order=gu rel_err=1.446e+00
+shuffled(32, 16) order=ug rel_err=1.406e+00
+M=2 unshuffled order=gu rel_err=1.405e+00
+M=16 unshuffled order=gu rel_err=1.405e+00

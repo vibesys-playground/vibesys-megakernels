@@ -1,0 +1,9 @@
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-fuse-cmancg/submission.py dense-fuse-cmancg 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-fuse-cro/submission.py dense-fuse-cro 20
+eval dense-step-qwen3-06b-b1-s128 <campaign-dir>/kbl/code/llm/subs/dense/dense-stockcd-cmancg/submission.py dense-stockcd-cmancg 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-trinorm-cmancg/submission.py moe-trinorm-cmancg 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-trinorm-cro/submission.py moe-trinorm-cro 20
+eval moe-step-qwen3-30b-a3b-b1-s128 <campaign-dir>/kbl/code/llm/subs/moe/moe-stockcd-cmancg/submission.py moe-stockcd-cmancg 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-stockcd-cmancg/submission.py w8-stockcd-cmancg 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-tricd-cmancg/submission.py w8-tricd-cmancg 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-stockcd-cmancg/submission.py w4-stockcd-cmancg 20

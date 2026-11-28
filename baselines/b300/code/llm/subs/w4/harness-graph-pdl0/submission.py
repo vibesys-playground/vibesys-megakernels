@@ -1,0 +1,8 @@
+# baseline harness-graph-pdl0
+import sys
+sys.path.insert(0, "/root/bl/llm/lib")
+from llmbl.entry import make_build
+K = {'builder': True}
+MODE = 'graph'
+PDL = False
+build = make_build(K, MODE, PDL)

@@ -1,0 +1,2 @@
+world-frame-step-waypoint15-1b-f128: ok_provisional (4.57x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": 4.574755880558466, "passed": 1, "total": 1}

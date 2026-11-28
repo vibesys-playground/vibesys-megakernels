@@ -1,0 +1,6 @@
+eval tts-frame-step-csm-1b-b1-s128 <campaign-dir>/kbl/code/mm/subs/mm-csm-stock-eager/submission.py mm-csm-stock-eager 20
+eval tts-frame-step-csm-1b-b1-s128 <campaign-dir>/kbl/code/mm/subs/mm-csm-stock-graph/submission.py mm-csm-stock-graph 20
+eval vla-action-step-pi05-b1 <campaign-dir>/kbl/code/mm/subs/mm-pi05-stock-eager/submission.py mm-pi05-stock-eager 20
+eval vla-action-step-pi05-b1 <campaign-dir>/kbl/code/mm/subs/mm-pi05-stock-graph/submission.py mm-pi05-stock-graph 20
+eval world-frame-step-waypoint15-1b-f128 <campaign-dir>/kbl/code/mm/subs/mm-wp-stock-eager/submission.py mm-wp-stock-eager 20
+eval world-frame-step-waypoint15-1b-f128 <campaign-dir>/kbl/code/mm/subs/mm-wp-stock-graph/submission.py mm-wp-stock-graph 20

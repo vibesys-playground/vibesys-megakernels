@@ -1,0 +1,2 @@
+world-frame-step-waypoint15-1b-f128: non_megakernel (2.89x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

@@ -1,0 +1,20 @@
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+[rank0]:[W1128 10:33:32.361845910 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank2]:[W1128 10:33:32.362746264 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank3]:[W1128 10:33:32.362746282 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank1]:[W1128 10:33:32.362830311 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+USDT:2026-11-28 10:38:33 21:21 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-28 10:38:33 22:22 SyncActivityProfilerHandler.cpp:39] profiler_startUSDT:2026-11-28 10:38:33 20:20 SyncActivityProfilerHandler.cpp:39] profiler_start
+
+USDT:2026-11-28 10:38:33 19:19 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-28 10:38:34 21:21 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-28 10:38:34 22:22 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-28 10:38:34 20:20 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-11-28 10:38:35 19:19 SyncActivityProfilerHandler.cpp:46] profiler_stop

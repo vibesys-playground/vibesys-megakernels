@@ -1,0 +1,314 @@
+{
+ "dense-step-qwen3-06b-b1-s128": [
+  {
+   "name": "best-graph-pdl1",
+   "kernels": "attn=fi, gemv=fi-cute-dsl+fusedQKV/GU, norm=fi",
+   "mode": "graph",
+   "pdl": true,
+   "prepacked": "yes",
+   "corr": "pass",
+   "p50": 1.4631680250167847,
+   "ref": 11.70956802368164,
+   "launches": 708,
+   "err": "",
+   "sub": "/root/bl/llm/subs/dense/best-graph-pdl1/submission.py",
+   "K": {
+    "fuse": true,
+    "norm": "fi",
+    "attn": "fi",
+    "gemv": "fi-cute-dsl"
+   }
+  },
+  {
+   "name": "bestc-cmancg-pdl1",
+   "kernels": "attn=fi, gemv=fi-cute-dsl+fusedQKV/GU, norm=ref",
+   "mode": "compile:max-autotune-no-cudagraphs+graph",
+   "pdl": true,
+   "prepacked": "yes",
+   "corr": "pass",
+   "p50": 0.8901439905166626,
+   "ref": 10.408960342407227,
+   "launches": 367,
+   "err": "",
+   "sub": "/root/bl/llm/subs/dense/bestc-cmancg-pdl1/submission.py",
+   "K": {
+    "fuse": true,
+    "attn": "fi",
+    "gemv": "fi-cute-dsl"
+   }
+  },
+  {
+   "name": "harness-graph-pdl0",
+   "kernels": "harness megabench.baselines builder",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 4.0926079750061035,
+   "ref": 10.18342399597168,
+   "launches": 2117,
+   "err": "",
+   "sub": "/root/bl/llm/subs/dense/harness-graph-pdl0/submission.py",
+   "K": {
+    "builder": true
+   }
+  },
+  {
+   "name": "stock-cmancg-pdl0",
+   "kernels": "attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "compile:max-autotune-no-cudagraphs+graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 0.9822080135345459,
+   "ref": 10.498496055603027,
+   "launches": 339,
+   "err": "",
+   "sub": "/root/bl/llm/subs/dense/stock-cmancg-pdl0/submission.py",
+   "K": {
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-eager-pdl0",
+   "kernels": "attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "eager",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 8.836159706115723,
+   "ref": 10.799327850341797,
+   "launches": 1809,
+   "err": "",
+   "sub": "/root/bl/llm/subs/dense/stock-eager-pdl0/submission.py",
+   "K": {
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-graph-pdl0",
+   "kernels": "attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 3.631455898284912,
+   "ref": 10.209216117858887,
+   "launches": 1809,
+   "err": "",
+   "sub": "/root/bl/llm/subs/dense/stock-graph-pdl0/submission.py",
+   "K": {
+    "attn": "sdpa-auto"
+   }
+  }
+ ],
+ "moe-step-qwen3-30b-a3b-b1-s128": [
+  {
+   "name": "bestg-cmancg-pdl1",
+   "kernels": "moe=gather, attn=fi, gemv=fi-cute-dsl+fusedQKV/GU, norm=ref",
+   "mode": "compile:max-autotune-no-cudagraphs+graph",
+   "pdl": true,
+   "prepacked": "yes",
+   "corr": "pass",
+   "p50": 3.5229759216308594,
+   "ref": 46.26348876953125,
+   "launches": 771,
+   "err": "",
+   "sub": "/root/bl/llm/subs/moe/bestg-cmancg-pdl1/submission.py",
+   "K": {
+    "fuse": true,
+    "attn": "fi",
+    "gemv": "fi-cute-dsl",
+    "moe": "gather"
+   }
+  },
+  {
+   "name": "stock-cmancg-pdl0",
+   "kernels": "moe=gather, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "compile:max-autotune-no-cudagraphs+graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 3.2622079849243164,
+   "ref": 39.11494445800781,
+   "launches": 771,
+   "err": "",
+   "sub": "/root/bl/llm/subs/moe/stock-cmancg-pdl0/submission.py",
+   "K": {
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-eager-pdl0",
+   "kernels": "moe=gather, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "eager",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 22.39673614501953,
+   "ref": 45.20915222167969,
+   "launches": 4961,
+   "err": "",
+   "sub": "/root/bl/llm/subs/moe/stock-eager-pdl0/submission.py",
+   "K": {
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-graph-pdl0",
+   "kernels": "moe=gather, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 16.36150360107422,
+   "ref": 46.44492721557617,
+   "launches": 4961,
+   "err": "",
+   "sub": "/root/bl/llm/subs/moe/stock-graph-pdl0/submission.py",
+   "K": {
+    "attn": "sdpa-auto"
+   }
+  }
+ ],
+ "quant-step-gemma3-4b-w8-b1-s128": [
+  {
+   "name": "best-graph-pdl0",
+   "kernels": "quant=triton, attn=fi, gemv=cublas, norm=fi",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 3.585632085800171,
+   "ref": 29.90220832824707,
+   "launches": 1029,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w8/best-graph-pdl0/submission.py",
+   "K": {
+    "quant": "triton",
+    "attn": "fi",
+    "norm": "fi"
+   }
+  },
+  {
+   "name": "harness-graph-pdl0",
+   "kernels": "harness megabench.baselines builder",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 7.888095855712891,
+   "ref": 30.15760040283203,
+   "launches": 4197,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w8/harness-graph-pdl0/submission.py",
+   "K": {
+    "builder": true
+   }
+  },
+  {
+   "name": "stock-cmancg-pdl0",
+   "kernels": "quant=dequant, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "compile:max-autotune-no-cudagraphs+graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 3.136255979537964,
+   "ref": 29.93168067932129,
+   "launches": 445,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w8/stock-cmancg-pdl0/submission.py",
+   "K": {
+    "quant": "dequant",
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-eager-pdl0",
+   "kernels": "quant=dequant, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "eager",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 27.47750473022461,
+   "ref": 29.721567153930664,
+   "launches": 3929,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w8/stock-eager-pdl0/submission.py",
+   "K": {
+    "quant": "dequant",
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-graph-pdl0",
+   "kernels": "quant=dequant, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 25.814016342163086,
+   "ref": 29.968223571777344,
+   "launches": 3929,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w8/stock-graph-pdl0/submission.py",
+   "K": {
+    "quant": "dequant",
+    "attn": "sdpa-auto"
+   }
+  }
+ ],
+ "quant-step-gemma3-4b-w4-b1-s128": [
+  {
+   "name": "stock-cmancg-pdl0",
+   "kernels": "quant=dequant, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "compile:max-autotune-no-cudagraphs+graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 4.6905598640441895,
+   "ref": 45.3744010925293,
+   "launches": 581,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w4/stock-cmancg-pdl0/submission.py",
+   "K": {
+    "quant": "dequant",
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-eager-pdl0",
+   "kernels": "quant=dequant, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "eager",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 42.89353561401367,
+   "ref": 45.27638244628906,
+   "launches": 5595,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w4/stock-eager-pdl0/submission.py",
+   "K": {
+    "quant": "dequant",
+    "attn": "sdpa-auto"
+   }
+  },
+  {
+   "name": "stock-graph-pdl0",
+   "kernels": "quant=dequant, attn=sdpa-auto, gemv=cublas, norm=ref",
+   "mode": "graph",
+   "pdl": false,
+   "prepacked": "no",
+   "corr": "pass",
+   "p50": 39.97145462036133,
+   "ref": 45.23680114746094,
+   "launches": 5595,
+   "err": "",
+   "sub": "/root/bl/llm/subs/w4/stock-graph-pdl0/submission.py",
+   "K": {
+    "quant": "dequant",
+    "attn": "sdpa-auto"
+   }
+  }
+ ]
+}

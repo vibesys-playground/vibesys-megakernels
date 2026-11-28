@@ -1,0 +1,38 @@
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "eager-bf16-scores(ref)", "us": 62.52, "host_loop_us": 105.55, "max_err": 0.003227248787879944, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "sdpa-default", "us": 100.35, "host_loop_us": 154.57, "max_err": 0.0008403658866882324, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "sdpa-math", "us": 101.23, "host_loop_us": 173.5, "max_err": 0.0008403658866882324, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "sdpa-efficient", "us": 107.47, "host_loop_us": 109.28, "max_err": 0.0008403658866882324, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "sdpa-flash", "us": null, "error": "RuntimeError: No available kernel. Aborting execution."}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "flash-varlen:ck(compacted)", "us": 76.15, "host_loop_us": 77.31, "max_err": 0.0008403658866882324, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "flash-varlen:aiter-tri(compacted)", "us": 94.8, "host_loop_us": 114.37, "max_err": 0.0008403658866882324, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "flash-varlen:fa2-tri(compacted)", "us": 76.09, "host_loop_us": 136.74, "max_err": 0.0008403658866882324, "note": ""}
+{"case": "pi05", "slot": "expert attn 50x1018 8/1 d256 masked", "backend": "flex_attention(compiled)", "us": null, "error": "InductorError: RuntimeError: No valid triton configs. OutOfResources: out of resource: shared memory, Required: 262144, Hardware limit: 163840. Reducing block sizes or `num_stages` may help.\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). Fo"}
+{"case": "pi05", "slot": "qkv 50x2560x1024", "backend": "hipblaslt(torch.bfloat16)", "us": 5.97, "host_loop_us": 17.58, "max_err": 0.012565135955810547, "note": ""}
+{"case": "pi05", "slot": "qkv 50x2560x1024", "backend": "rocblas(torch.bfloat16)", "us": 6.02, "host_loop_us": 17.65, "max_err": 0.012565135955810547, "note": ""}
+{"case": "pi05", "slot": "qkv 50x2560x1024", "backend": "aiter.tgemm", "us": 6.0, "host_loop_us": 22.05, "max_err": 0.012565135955810547, "note": ""}
+{"case": "pi05", "slot": "qkv 50x2560x1024", "backend": "aiter.triton.gemm_a16w16", "us": 9.1, "host_loop_us": 33.12, "max_err": 0.012565135955810547, "note": ""}
+{"case": "pi05", "slot": "qkv 50x2560x1024", "backend": "inductor-max-autotune", "us": 4.35, "host_loop_us": 20.19, "max_err": 0.012565135955810547, "note": ""}
+{"case": "pi05", "slot": "gate/up 50x8192x1024", "backend": "hipblaslt(torch.bfloat16)", "us": 7.29, "host_loop_us": 18.3, "max_err": 0.014687061309814453, "note": ""}
+{"case": "pi05", "slot": "gate/up 50x8192x1024", "backend": "rocblas(torch.bfloat16)", "us": 7.21, "host_loop_us": 17.36, "max_err": 0.014687061309814453, "note": ""}
+{"case": "pi05", "slot": "gate/up 50x8192x1024", "backend": "aiter.tgemm", "us": 7.16, "host_loop_us": 24.38, "max_err": 0.014687061309814453, "note": ""}
+{"case": "pi05", "slot": "gate/up 50x8192x1024", "backend": "aiter.triton.gemm_a16w16", "us": 10.07, "host_loop_us": 33.43, "max_err": 0.014687061309814453, "note": ""}
+{"case": "pi05", "slot": "gate/up 50x8192x1024", "backend": "inductor-max-autotune", "us": 6.1, "host_loop_us": 20.18, "max_err": 0.014687061309814453, "note": ""}
+{"case": "pi05", "slot": "down 50x1024x4096", "backend": "hipblaslt(torch.bfloat16)", "us": 9.22, "host_loop_us": 18.39, "max_err": 0.012701988220214844, "note": ""}
+{"case": "pi05", "slot": "down 50x1024x4096", "backend": "rocblas(torch.bfloat16)", "us": 8.24, "host_loop_us": 18.2, "max_err": 0.012701988220214844, "note": ""}
+{"case": "pi05", "slot": "down 50x1024x4096", "backend": "aiter.tgemm", "us": 9.4, "host_loop_us": 21.99, "max_err": 0.012701988220214844, "note": ""}
+{"case": "pi05", "slot": "down 50x1024x4096", "backend": "aiter.triton.gemm_a16w16", "us": 26.95, "host_loop_us": 32.38, "max_err": 0.012701988220214844, "note": ""}
+{"case": "pi05", "slot": "down 50x1024x4096", "backend": "inductor-max-autotune", "us": 10.2, "host_loop_us": 19.65, "max_err": 0.012701988220214844, "note": ""}
+{"case": "pi05", "slot": "o_proj 50x1024x2048", "backend": "hipblaslt(torch.bfloat16)", "us": 8.29, "host_loop_us": 18.91, "max_err": 0.015005111694335938, "note": ""}
+{"case": "pi05", "slot": "o_proj 50x1024x2048", "backend": "rocblas(torch.bfloat16)", "us": 6.84, "host_loop_us": 18.19, "max_err": 0.015005111694335938, "note": ""}
+{"case": "pi05", "slot": "o_proj 50x1024x2048", "backend": "aiter.tgemm", "us": 8.51, "host_loop_us": 22.33, "max_err": 0.015005111694335938, "note": ""}
+{"case": "pi05", "slot": "o_proj 50x1024x2048", "backend": "aiter.triton.gemm_a16w16", "us": 14.81, "host_loop_us": 31.45, "max_err": 0.015005111694335938, "note": ""}
+{"case": "pi05", "slot": "o_proj 50x1024x2048", "backend": "inductor-max-autotune", "us": 5.24, "host_loop_us": 19.47, "max_err": 0.015005111694335938, "note": ""}
+{"case": "pi05", "slot": "adaRMS mod fp32 1x3072x1024 (per step)", "backend": "hipblaslt(torch.float32)", "us": 6.13, "host_loop_us": 18.83, "max_err": 1.430511474609375e-06, "note": ""}
+{"case": "pi05", "slot": "adaRMS mod fp32 1x3072x1024 (per step)", "backend": "rocblas(torch.float32)", "us": 18.38, "host_loop_us": 18.41, "max_err": 3.0994415283203125e-06, "note": ""}
+{"case": "pi05", "slot": "adaRMS mod fp32 1x3072x1024 (per step)", "backend": "inductor-max-autotune", "us": 3.14, "host_loop_us": 20.34, "max_err": 3.0919909477233887e-07, "note": ""}
+{"case": "pi05", "slot": "adaRMS mod fp32 10x3072x1024 (hoisted)", "backend": "hipblaslt(torch.float32)", "us": 6.67, "host_loop_us": 15.82, "max_err": 1.6689300537109375e-06, "note": ""}
+{"case": "pi05", "slot": "adaRMS mod fp32 10x3072x1024 (hoisted)", "backend": "rocblas(torch.float32)", "us": 18.5, "host_loop_us": 18.55, "max_err": 5.245208740234375e-06, "note": ""}
+{"case": "pi05", "slot": "adaRMS mod fp32 10x3072x1024 (hoisted)", "backend": "inductor-max-autotune", "us": 9.08, "host_loop_us": 19.9, "max_err": 4.76837158203125e-06, "note": ""}
+{"case": "pi05", "slot": "gelu_tanh_and_mul 50x4096", "backend": "eager", "us": 7.02, "host_loop_us": 11.01, "max_err": 0.03270101547241211, "note": ""}
+{"case": "pi05", "slot": "gelu_tanh_and_mul 50x4096", "backend": "torch.compile", "us": 2.53, "host_loop_us": 18.44, "max_err": 0.030858993530273438, "note": ""}
+{"case": "pi05", "slot": "gelu_tanh_and_mul 50x4096", "backend": "aiter.gelu_tanh_and_mul", "us": 2.69, "host_loop_us": 17.89, "max_err": 0.030858993530273438, "note": ""}

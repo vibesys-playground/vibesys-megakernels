@@ -1,0 +1,2 @@
+moe-step-qwen3-30b-a3b-b1-s128: non_megakernel (12.30x GPU-event vs best available baseline)
+{"results": "/tmp/result.jsonl", "provisional_geomean_speedup": null, "passed": 0, "total": 1}

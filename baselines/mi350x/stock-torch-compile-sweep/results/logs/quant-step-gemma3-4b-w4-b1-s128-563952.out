@@ -1,0 +1,41 @@
+job 563952 on mi350x-node-5: quant-step-gemma3-4b-w4-b1-s128, configs eager inductor max-autotune-no-cudagraphs reduce-overhead max-autotune
+2026-11-27T23:17:26-06:00 quant-step-gemma3-4b-w4-b1-s128 eager start
+2026-11-27T23:17:39-06:00 quant-step-gemma3-4b-w4-b1-s128 eager end rc=0
+2026-11-27T23:17:39-06:00 quant-step-gemma3-4b-w4-b1-s128 inductor start
+2026-11-27T23:18:47-06:00 quant-step-gemma3-4b-w4-b1-s128 inductor end rc=0
+2026-11-27T23:18:47-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:33:47-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:33:47-06:00 quant-step-gemma3-4b-w4-b1-s128 reduce-overhead start
+2026-11-27T23:35:01-06:00 quant-step-gemma3-4b-w4-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:35:01-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune start
+2026-11-27T23:49:21-06:00 quant-step-gemma3-4b-w4-b1-s128 max-autotune end rc=0
+
+----------------------------------------------------------------------
+Omnistat Report Card for Job Id: 563952
+----------------------------------------------------------------------
+
+Job Overview (Num Nodes = 1, Machine = HPC Fund)
+ --> Start time = 2026-11-27 23:17:52
+ --> End   time = 2026-11-27 23:52:22
+ --> Duration   = 2070 secs
+
+GPU Statistics:
+
+           | Utilization (%)  |  Memory Use (%)  | Temperature (C)  |    Power (W)     | Energy (kWh) |
+     GPU # |    Max     Mean  |    Max     Mean  |    Max     Mean  |    Max     Mean  |    Total     |
+    ---------------------------------------------------------------------------------------------------
+         0 |  100.00   13.31  |    5.00    2.91  |   58.00   56.07  |  616.00  346.87  |   1.99e-01   |
+
+Approximate Total GPU Energy Consumed = 1.99e-01 kWh
+
+Host Statistics:
+
+    # CPUs | CPU Utilization (%)  |    Memory Use (%)    |
+           |    Max       Mean    |    Max       Mean    |
+    ------------------------------------------------------
+        24 |   24.00      1.47    |    5.84      4.87    |
+
+--
+Query interval = 30.000 secs
+Query execution time = 0.1 secs
+Version = 1.13.0

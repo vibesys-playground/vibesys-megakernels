@@ -1,0 +1,923 @@
+[
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "eager-bf16-scores(ref)",
+  "us": 15.7,
+  "host_loop_us": 104.51,
+  "max_err": 0.0027415454387664795,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "sdpa-math",
+  "us": 32.27,
+  "host_loop_us": 184.22,
+  "max_err": 0.0009700655937194824,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "sdpa-efficient",
+  "us": 14.9,
+  "host_loop_us": 63.04,
+  "max_err": 0.0018186569213867188,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "sdpa-flash",
+  "us": 13.03,
+  "host_loop_us": 66.87,
+  "max_err": 0.0018186569213867188,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "sdpa-cudnn",
+  "us": 9.16,
+  "host_loop_us": 68.06,
+  "max_err": 0.0018186569213867188,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_prefill-fa2",
+  "us": 3.53,
+  "host_loop_us": 33.94,
+  "max_err": 0.0015686750411987305,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_prefill-fa3",
+  "us": null,
+  "error": "RuntimeError: Check failed: (status == cudaSuccess) is false: single_prefill_with_kv_cache_sm90 failed with error: no kernel image is available for execution on the device"
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_prefill-cudnn",
+  "us": null,
+  "error": "ValueError: Invalid backend: cudnn"
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_prefill-trtllm-gen",
+  "us": null,
+  "error": "ValueError: Invalid backend: trtllm-gen"
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_prefill-auto",
+  "us": 3.49,
+  "host_loop_us": 35.57,
+  "max_err": 0.0015686750411987305,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "fa4-cute",
+  "us": 3.91,
+  "host_loop_us": 119.51,
+  "max_err": 0.0018186569213867188,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_decode",
+  "us": 4.12,
+  "host_loop_us": 33.14,
+  "max_err": 0.0009700655937194824,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flashinfer-single_decode-tc",
+  "us": 3.52,
+  "host_loop_us": 39.32,
+  "max_err": 0.0015686750411987305,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone attn decode 1x129 32/8 d64",
+  "backend": "flex_attention(compiled)",
+  "us": 12.0,
+  "host_loop_us": 98.41,
+  "max_err": 0.0018186569213867188,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "eager-bf16-scores(ref)",
+  "us": 13.2,
+  "host_loop_us": 108.06,
+  "max_err": 0.004647314548492432,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "sdpa-math",
+  "us": 28.17,
+  "host_loop_us": 183.72,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "sdpa-efficient",
+  "us": 10.62,
+  "host_loop_us": 63.16,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "sdpa-flash",
+  "us": 9.73,
+  "host_loop_us": 67.28,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "sdpa-cudnn",
+  "us": 7.27,
+  "host_loop_us": 67.79,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_prefill-fa2",
+  "us": 4.19,
+  "host_loop_us": 34.16,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_prefill-fa3",
+  "us": null,
+  "error": "RuntimeError: Check failed: (status == cudaSuccess) is false: single_prefill_with_kv_cache_sm90 failed with error: no kernel image is available for execution on the device"
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_prefill-cudnn",
+  "us": null,
+  "error": "ValueError: Invalid backend: cudnn"
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_prefill-trtllm-gen",
+  "us": null,
+  "error": "ValueError: Invalid backend: trtllm-gen"
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_prefill-auto",
+  "us": 4.19,
+  "host_loop_us": 33.72,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "fa4-cute",
+  "us": 3.91,
+  "host_loop_us": 120.49,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_decode",
+  "us": 2.13,
+  "host_loop_us": 33.76,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flashinfer-single_decode-tc",
+  "us": 4.17,
+  "host_loop_us": 38.81,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth attn decode 1x16 8/2 d128 (mid of 1..32)",
+  "backend": "flex_attention(compiled)",
+  "us": 13.72,
+  "host_loop_us": 119.18,
+  "max_err": 0.003100156784057617,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone qkv gemv 1x3072x2048",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 6.76,
+  "host_loop_us": 11.68,
+  "max_err": 0.00771641731262207,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone qkv gemv 1x3072x2048",
+  "backend": "inductor-max-autotune",
+  "us": 3.13,
+  "host_loop_us": 39.68,
+  "max_err": 0.00771641731262207,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone gate/up gemv 1x16384x2048",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 7.28,
+  "host_loop_us": 12.43,
+  "max_err": 0.007807493209838867,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone gate/up gemv 1x16384x2048",
+  "backend": "inductor-max-autotune",
+  "us": 8.54,
+  "host_loop_us": 39.75,
+  "max_err": 0.007807493209838867,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone down gemv 1x2048x8192",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 7.35,
+  "host_loop_us": 15.4,
+  "max_err": 0.007643938064575195,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "backbone down gemv 1x2048x8192",
+  "backend": "inductor-max-autotune",
+  "us": 6.3,
+  "host_loop_us": 40.07,
+  "max_err": 0.007643938064575195,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth gate/up gemv 1x16384x1024",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 4.53,
+  "host_loop_us": 12.06,
+  "max_err": 0.007802009582519531,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth gate/up gemv 1x16384x1024",
+  "backend": "inductor-max-autotune",
+  "us": 5.12,
+  "host_loop_us": 38.94,
+  "max_err": 0.007802009582519531,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth down gemv 1x1024x8192",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 7.92,
+  "host_loop_us": 15.96,
+  "max_err": 0.0077517032623291016,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "depth down gemv 1x1024x8192",
+  "backend": "inductor-max-autotune",
+  "us": 3.05,
+  "host_loop_us": 39.45,
+  "max_err": 0.0077517032623291016,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "codebook head gemv 1x2051x1024 (x@W)",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 4.21,
+  "host_loop_us": 9.24,
+  "max_err": 0.007797718048095703,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "codebook head gemv 1x2051x1024 (x@W)",
+  "backend": "inductor-max-autotune",
+  "us": 4.26,
+  "host_loop_us": 47.25,
+  "max_err": 0.007797718048095703,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "rmsnorm 1x2048",
+  "backend": "eager",
+  "us": 12.57,
+  "host_loop_us": 58.79,
+  "max_err": 0.013380050659179688,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "rmsnorm 1x2048",
+  "backend": "torch.compile",
+  "us": 1.76,
+  "host_loop_us": 38.97,
+  "max_err": 0.007614612579345703,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "rmsnorm 1x2048",
+  "backend": "flashinfer.rmsnorm",
+  "us": 1.48,
+  "host_loop_us": 16.6,
+  "max_err": 0.007614612579345703,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "rmsnorm 1x2048",
+  "backend": "flashinfer.rmsnorm(pdl)",
+  "us": 1.5,
+  "host_loop_us": 16.57,
+  "max_err": 0.007614612579345703,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "rmsnorm 1x2048",
+  "backend": "F.rms_norm",
+  "us": 2.7,
+  "host_loop_us": 9.19,
+  "max_err": 0.007614612579345703,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "silu_and_mul 1x8192",
+  "backend": "eager",
+  "us": 2.87,
+  "host_loop_us": 16.72,
+  "max_err": 0.022006988525390625,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "silu_and_mul 1x8192",
+  "backend": "torch.compile",
+  "us": 1.34,
+  "host_loop_us": 38.3,
+  "max_err": 0.012790679931640625,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "silu_and_mul 1x8192",
+  "backend": "flashinfer.silu_and_mul",
+  "us": 1.08,
+  "host_loop_us": 10.71,
+  "max_err": 0.012790679931640625,
+  "note": ""
+ },
+ {
+  "case": "csm",
+  "slot": "silu_and_mul 1x8192",
+  "backend": "flashinfer.silu_and_mul(pdl)",
+  "us": 1.1,
+  "host_loop_us": 10.79,
+  "max_err": 0.012790679931640625,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "eager-bf16-scores(ref)",
+  "us": 43.72,
+  "host_loop_us": 135.38,
+  "max_err": 0.0026509612798690796,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "sdpa-math",
+  "us": 76.31,
+  "host_loop_us": 225.44,
+  "max_err": 0.00048823654651641846,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "sdpa-efficient",
+  "us": 73.9,
+  "host_loop_us": 103.06,
+  "max_err": 0.000764697790145874,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "sdpa-flash",
+  "us": null,
+  "error": "RuntimeError: No available kernel. Aborting execution."
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "sdpa-cudnn",
+  "us": null,
+  "error": "RuntimeError: No available kernel. Aborting execution."
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "flashinfer-single_prefill-custom_mask(fa2)",
+  "us": 17.83,
+  "host_loop_us": 53.29,
+  "max_err": 0.0010901540517807007,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "fa4-cute-seqused_k(compacted)",
+  "us": 15.12,
+  "host_loop_us": 135.83,
+  "max_err": 0.000873178243637085,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "expert attn 50x1018 8/1 d256 masked",
+  "backend": "flex_attention(compiled)",
+  "us": null,
+  "error": "InductorError: LoweringException: NoValidChoicesError: No choices to select. Provided reason: No choices exist for backend. please consider adding ATEN into max_autotune_gemm_backends config (defined in torch/_inductor/config.py) to allow at least one choice. \n  target: flex_attention\n  args[0]: TensorBox(StorageB"
+ },
+ {
+  "case": "pi05",
+  "slot": "qkv 50x2560x1024",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 2.84,
+  "host_loop_us": 11.93,
+  "max_err": 0.014384746551513672,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "qkv 50x2560x1024",
+  "backend": "inductor-max-autotune",
+  "us": 2.82,
+  "host_loop_us": 52.71,
+  "max_err": 0.014384746551513672,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "gate/up 50x8192x1024",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 3.62,
+  "host_loop_us": 11.96,
+  "max_err": 0.01557302474975586,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "gate/up 50x8192x1024",
+  "backend": "inductor-max-autotune",
+  "us": 3.61,
+  "host_loop_us": 52.16,
+  "max_err": 0.01557302474975586,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "down 50x1024x4096",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 6.06,
+  "host_loop_us": 12.5,
+  "max_err": 0.011977195739746094,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "down 50x1024x4096",
+  "backend": "inductor-max-autotune",
+  "us": 6.05,
+  "host_loop_us": 52.92,
+  "max_err": 0.011977195739746094,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "o_proj 50x1024x2048",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 3.81,
+  "host_loop_us": 11.84,
+  "max_err": 0.007810831069946289,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "o_proj 50x1024x2048",
+  "backend": "inductor-max-autotune",
+  "us": 3.81,
+  "host_loop_us": 36.69,
+  "max_err": 0.007810831069946289,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "adaRMS mod fp32 1x3072x1024 (per step)",
+  "backend": "cublas(torch.float32)",
+  "us": 3.7,
+  "host_loop_us": 10.8,
+  "max_err": 4.76837158203125e-07,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "adaRMS mod fp32 1x3072x1024 (per step)",
+  "backend": "inductor-max-autotune",
+  "us": 3.73,
+  "host_loop_us": 33.93,
+  "max_err": 4.76837158203125e-07,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "adaRMS mod fp32 10x3072x1024 (hoisted)",
+  "backend": "cublas(torch.float32)",
+  "us": 14.14,
+  "host_loop_us": 14.97,
+  "max_err": 7.152557373046875e-07,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "adaRMS mod fp32 10x3072x1024 (hoisted)",
+  "backend": "inductor-max-autotune",
+  "us": 14.15,
+  "host_loop_us": 34.05,
+  "max_err": 7.152557373046875e-07,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "gelu_tanh_and_mul 50x4096",
+  "backend": "eager",
+  "us": 4.85,
+  "host_loop_us": 18.02,
+  "max_err": 0.03731346130371094,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "gelu_tanh_and_mul 50x4096",
+  "backend": "torch.compile",
+  "us": 1.59,
+  "host_loop_us": 39.28,
+  "max_err": 0.031029701232910156,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "gelu_tanh_and_mul 50x4096",
+  "backend": "flashinfer.gelu_tanh_and_mul",
+  "us": 1.2,
+  "host_loop_us": 11.19,
+  "max_err": 0.031029701232910156,
+  "note": ""
+ },
+ {
+  "case": "pi05",
+  "slot": "gelu_tanh_and_mul 50x4096",
+  "backend": "flashinfer.gelu_tanh_and_mul(pdl)",
+  "us": 1.17,
+  "host_loop_us": 11.07,
+  "max_err": 0.031029701232910156,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "eager-bf16-scores(ref)",
+  "us": 1175.97,
+  "host_loop_us": 1184.83,
+  "max_err": 0.0009264573454856873,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "sdpa-math",
+  "us": 2109.58,
+  "host_loop_us": 2132.68,
+  "max_err": 0.00024393945932388306,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "sdpa-efficient",
+  "us": 464.7,
+  "host_loop_us": 467.57,
+  "max_err": 0.00031594187021255493,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "sdpa-flash",
+  "us": 213.06,
+  "host_loop_us": 215.93,
+  "max_err": 0.0002930164337158203,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "sdpa-cudnn",
+  "us": 151.64,
+  "host_loop_us": 154.81,
+  "max_err": 0.0003810971975326538,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "flashinfer-single_prefill-fa2",
+  "us": 110.93,
+  "host_loop_us": 113.12,
+  "max_err": 0.0004647001624107361,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "flashinfer-single_prefill-fa3",
+  "us": null,
+  "error": "RuntimeError: Check failed: (status == cudaSuccess) is false: single_prefill_with_kv_cache_sm90 failed with error: no kernel image is available for execution on the device"
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "flashinfer-single_prefill-cudnn",
+  "us": null,
+  "error": "ValueError: Invalid backend: cudnn"
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "flashinfer-single_prefill-trtllm-gen",
+  "us": null,
+  "error": "ValueError: Invalid backend: trtllm-gen"
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "flashinfer-single_prefill-auto",
+  "us": 110.9,
+  "host_loop_us": 113.16,
+  "max_err": 0.0004647001624107361,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "fa4-cute",
+  "us": 60.88,
+  "host_loop_us": 128.86,
+  "max_err": 0.00033324211835861206,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "attn 512x8192 32/16 d64 (all layers)",
+  "backend": "flex_attention(compiled)",
+  "us": 116.6,
+  "host_loop_us": 119.47,
+  "max_err": 0.00031594187021255493,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "qkv 512x4096x2048",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 6.44,
+  "host_loop_us": 12.44,
+  "max_err": 0.01563262939453125,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "qkv 512x4096x2048",
+  "backend": "inductor-max-autotune",
+  "us": 6.41,
+  "host_loop_us": 37.32,
+  "max_err": 0.01563262939453125,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "o_proj 512x2048x2048",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 5.37,
+  "host_loop_us": 12.33,
+  "max_err": 0.015513896942138672,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "o_proj 512x2048x2048",
+  "backend": "inductor-max-autotune",
+  "us": 5.36,
+  "host_loop_us": 37.89,
+  "max_err": 0.015513896942138672,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "fc1 512x8192x2048",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 11.19,
+  "host_loop_us": 12.26,
+  "max_err": 0.015588760375976562,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "fc1 512x8192x2048",
+  "backend": "inductor-max-autotune",
+  "us": 11.22,
+  "host_loop_us": 37.45,
+  "max_err": 0.015588760375976562,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "fc2 512x2048x8192",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 14.9,
+  "host_loop_us": 15.63,
+  "max_err": 0.015569210052490234,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "fc2 512x2048x8192",
+  "backend": "inductor-max-autotune",
+  "us": 14.96,
+  "host_loop_us": 37.41,
+  "max_err": 0.015569210052490234,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "cond mod 1x6144x2048 (per pass)",
+  "backend": "cublas(torch.bfloat16)",
+  "us": 5.15,
+  "host_loop_us": 12.22,
+  "max_err": 0.0077152252197265625,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "cond mod 1x6144x2048 (per pass)",
+  "backend": "inductor-max-autotune",
+  "us": 5.06,
+  "host_loop_us": 38.03,
+  "max_err": 0.0077152252197265625,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "rms (no weight) 512x2048",
+  "backend": "eager",
+  "us": 23.09,
+  "host_loop_us": 58.46,
+  "max_err": 0.015275955200195312,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "rms (no weight) 512x2048",
+  "backend": "torch.compile",
+  "us": 2.36,
+  "host_loop_us": 41.0,
+  "max_err": 0.015275955200195312,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "rms (no weight) 512x2048",
+  "backend": "flashinfer.rmsnorm",
+  "us": 1.94,
+  "host_loop_us": 17.91,
+  "max_err": 0.015275955200195312,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "rms (no weight) 512x2048",
+  "backend": "flashinfer.rmsnorm(pdl)",
+  "us": 1.95,
+  "host_loop_us": 18.03,
+  "max_err": 0.015275955200195312,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "rms (no weight) 512x2048",
+  "backend": "F.rms_norm",
+  "us": 3.17,
+  "host_loop_us": 9.91,
+  "max_err": 0.015275955200195312,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "per-head rms (no weight) 16384x64",
+  "backend": "eager",
+  "us": 21.78,
+  "host_loop_us": 58.63,
+  "max_err": 0.01550912857055664,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "per-head rms (no weight) 16384x64",
+  "backend": "torch.compile",
+  "us": 2.14,
+  "host_loop_us": 40.74,
+  "max_err": 0.01550912857055664,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "per-head rms (no weight) 16384x64",
+  "backend": "flashinfer.rmsnorm",
+  "us": 2.18,
+  "host_loop_us": 17.78,
+  "max_err": 0.01550912857055664,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "per-head rms (no weight) 16384x64",
+  "backend": "flashinfer.rmsnorm(pdl)",
+  "us": 2.17,
+  "host_loop_us": 17.71,
+  "max_err": 0.01550912857055664,
+  "note": ""
+ },
+ {
+  "case": "waypoint",
+  "slot": "per-head rms (no weight) 16384x64",
+  "backend": "F.rms_norm",
+  "us": 11.9,
+  "host_loop_us": 12.7,
+  "max_err": 0.01550912857055664,
+  "note": ""
+ }
+]

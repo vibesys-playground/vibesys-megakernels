@@ -1,0 +1,89 @@
+{
+ "dense-fuse-cmancg": [
+  "dense",
+  {
+   "attn": "sdpa-auto",
+   "fuse": true
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ],
+ "dense-fuse-cro": [
+  "dense",
+  {
+   "attn": "sdpa-auto",
+   "fuse": true
+  },
+  "compile:reduce-overhead"
+ ],
+ "dense-stockcd-cmancg": [
+  "dense",
+  {
+   "attn": "sdpa-auto",
+   "inductor": {
+    "coordinate_descent_tuning": true
+   }
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ],
+ "moe-trinorm-cmancg": [
+  "moe",
+  {
+   "attn": "sdpa-auto",
+   "fuse": true,
+   "moe": "triton"
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ],
+ "moe-trinorm-cro": [
+  "moe",
+  {
+   "attn": "sdpa-auto",
+   "fuse": true,
+   "moe": "triton"
+  },
+  "compile:reduce-overhead"
+ ],
+ "moe-stockcd-cmancg": [
+  "moe",
+  {
+   "attn": "sdpa-auto",
+   "inductor": {
+    "coordinate_descent_tuning": true
+   }
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ],
+ "w8-stockcd-cmancg": [
+  "w8",
+  {
+   "attn": "sdpa-auto",
+   "quant": "dequant",
+   "inductor": {
+    "coordinate_descent_tuning": true
+   }
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ],
+ "w8-tricd-cmancg": [
+  "w8",
+  {
+   "attn": "sdpa-auto",
+   "quant": "triton",
+   "inductor": {
+    "coordinate_descent_tuning": true
+   }
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ],
+ "w4-stockcd-cmancg": [
+  "w4",
+  {
+   "attn": "sdpa-auto",
+   "quant": "dequant",
+   "inductor": {
+    "coordinate_descent_tuning": true
+   }
+  },
+  "compile:max-autotune-no-cudagraphs+graph"
+ ]
+}

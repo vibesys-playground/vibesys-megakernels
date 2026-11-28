@@ -1,0 +1,11 @@
+job 563950 on mi350x-node-5: moe-step-qwen3-30b-a3b-b1-s128, configs eager inductor max-autotune-no-cudagraphs reduce-overhead max-autotune
+2026-11-27T23:14:57-06:00 moe-step-qwen3-30b-a3b-b1-s128 eager start
+2026-11-27T23:15:16-06:00 moe-step-qwen3-30b-a3b-b1-s128 eager end rc=0
+2026-11-27T23:15:16-06:00 moe-step-qwen3-30b-a3b-b1-s128 inductor start
+2026-11-27T23:15:42-06:00 moe-step-qwen3-30b-a3b-b1-s128 inductor end rc=0
+2026-11-27T23:15:42-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune-no-cudagraphs start
+2026-11-27T23:16:12-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune-no-cudagraphs end rc=0
+2026-11-27T23:16:12-06:00 moe-step-qwen3-30b-a3b-b1-s128 reduce-overhead start
+2026-11-27T23:16:37-06:00 moe-step-qwen3-30b-a3b-b1-s128 reduce-overhead end rc=0
+2026-11-27T23:16:37-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune start
+2026-11-27T23:17:10-06:00 moe-step-qwen3-30b-a3b-b1-s128 max-autotune end rc=0

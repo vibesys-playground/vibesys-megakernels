@@ -1,0 +1,23 @@
+2026-11-28T10:03:49+00:00 start dense-step-qwen3-06b-b1-s128-trn2-tp4 O2+sdpa (cores 0-3)
+2026-11-28T10:07:24+00:00 end dense-step-qwen3-06b-b1-s128-trn2-tp4 O2+sdpa rc=0: {"status":"non_megakernel","p50":4.747710466384888,"wall_seconds":207.4}
+2026-11-28T10:27:18+00:00 start quant-step-gemma3-4b-w8-b1-s128-trn2-tp4 O2+sdpa (cores 0-3)
+2026-11-28T10:32:24+00:00 end quant-step-gemma3-4b-w8-b1-s128-trn2-tp4 O2+sdpa rc=0: {"status":"non_megakernel","p50":13.282926082611084,"wall_seconds":298.9}
+2026-11-28T10:32:24+00:00 start quant-step-gemma3-4b-w8-b1-s128-trn2-tp4 O2+nkilib (cores 0-3)
+2026-11-28T10:33:11+00:00 end quant-step-gemma3-4b-w8-b1-s128-trn2-tp4 O2+nkilib rc=0: {"status":"error","p50":null,"wall_seconds":40.7}
+2026-11-28T10:33:11+00:00 start quant-step-gemma3-4b-w4-b1-s128-trn2-tp4 O2+sdpa (cores 0-3)
+2026-11-28T10:40:12+00:00 end quant-step-gemma3-4b-w4-b1-s128-trn2-tp4 O2+sdpa rc=0: {"status":"non_megakernel","p50":16.108640670776367,"wall_seconds":413.1}
+2026-11-28T10:40:12+00:00 start quant-step-gemma3-4b-w4-b1-s128-trn2-tp4 O2+nkilib (cores 0-3)
+2026-11-28T10:41:09+00:00 end quant-step-gemma3-4b-w4-b1-s128-trn2-tp4 O2+nkilib rc=0: {"status":"error","p50":null,"wall_seconds":50.4}
+2026-11-28T10:41:09+00:00 start moe-step-qwen3-30b-a3b-b1-s128-trn2-tp4 O2+moe-dense (cores 0-3)
+2026-11-28T10:59:29+00:00 end moe-step-qwen3-30b-a3b-b1-s128-trn2-tp4 O2+moe-dense rc=0: {"status":"non_megakernel","p50":32.812618255615234,"wall_seconds":1092.9}
+2026-11-28T10:59:29+00:00 start moe-step-qwen3-30b-a3b-b1-s128-trn2-tp4 O2+moe-dense+sdpa (cores 0-3)
+2026-11-28T11:17:57+00:00 end moe-step-qwen3-30b-a3b-b1-s128-trn2-tp4 O2+moe-dense+sdpa rc=0: {"status":"non_megakernel","p50":33.03544235229492,"wall_seconds":1100.3}
+2026-11-28T11:17:57+00:00 start moe-step-qwen3-30b-a3b-b1-s128-trn2-tp4 O2+moe-dense+nkilib (cores 0-3)
+2026-11-28T11:33:27+00:00 end moe-step-qwen3-30b-a3b-b1-s128-trn2-tp4 O2+moe-dense+nkilib rc=0: {"status":"non_megakernel","p50":38.384782791137695,"wall_seconds":922.8}
+2026-11-28T11:33:27+00:00 start tts-frame-step-csm-1b-b1-s128-trn2-nc1 O2+graphfix (cores 0)
+2026-11-28T11:45:07+00:00 end tts-frame-step-csm-1b-b1-s128-trn2-nc1 O2+graphfix rc=0: {"status":"non_megakernel","p50":35.611942291259766,"wall_seconds":693.1}
+2026-11-28T11:45:07+00:00 start tts-frame-step-csm-1b-b1-s128-trn2-nc1 O2+graphfix+sdpa (cores 0)
+2026-11-28T11:55:30+00:00 end tts-frame-step-csm-1b-b1-s128-trn2-nc1 O2+graphfix+sdpa rc=0: {"status":"non_megakernel","p50":35.695960998535156,"wall_seconds":616.2}
+2026-11-28T11:55:30+00:00 start world-frame-step-waypoint15-1b-f128-trn2-nc1 O2+sdpa (cores 0)
+2026-11-28T12:49:49+00:00 end world-frame-step-waypoint15-1b-f128-trn2-nc1 O2+sdpa rc=0: {"status":"non_megakernel","p50":470.53675842285156,"wall_seconds":3252.0}
+2026-11-28T12:49:49+00:00 sweep done

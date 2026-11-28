@@ -1,0 +1,21 @@
+/opt/venv/lib/python3.12/site-packages/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+[rank0]:[W1126 09:54:52.872281771 ProcessGroupGloo.cpp:527] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8] torch._dynamo hit config.recompile_limit (8)
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8]    function: '_layer' (<harness>/megabench/tasks/csm.py:71)
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8]    last reason: 5/7: layer == 7                                               # xn = rms(x, w["ln1"][layer], RMS_EPS)  # <harness>/megabench/tasks/csm.py:75 in _layer
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8] User stack trace:
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8]   File "<harness>/megabench/tasks/csm.py", line 75, in _layer
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8]     xn = rms(x, w["ln1"][layer], RMS_EPS)
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank0]:W1126 09:55:01.832000 18 torch/_dynamo/convert_frame.py:2008] [5/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8] torch._dynamo hit config.recompile_limit (8)
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8]    function: 'choose' (<harness>/megabench/tasks/csm.py:153)
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8]    last reason: 7/7: index == 7                                               # return forced_codes[index] if forced_codes is not None else logits[index].argmax()  # <harness>/megabench/tasks/csm.py:154 in choose
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8] User stack trace:
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8]   File "<harness>/megabench/tasks/csm.py", line 154, in choose
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8]     return forced_codes[index] if forced_codes is not None else logits[index].argmax()
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank0]:W1126 09:56:40.802000 18 torch/_dynamo/convert_frame.py:2008] [7/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+USDT:2026-11-26 09:58:49 18:18 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-26 09:58:52 18:18 SyncActivityProfilerHandler.cpp:46] profiler_stop

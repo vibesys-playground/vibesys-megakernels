@@ -1,0 +1,16 @@
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-tri-graph/submission.py w8-tri-graph 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-tri-cmancg/submission.py w8-tri-cmancg 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-tri-cro/submission.py w8-tri-cro 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-tri-cma/submission.py w8-tri-cma 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-hw8a16-graph/submission.py w8-hw8a16-graph 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-hw8a16-cmancg/submission.py w8-hw8a16-cmancg 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-hw8a16-cro/submission.py w8-hw8a16-cro 20
+eval quant-step-gemma3-4b-w8-b1-s128 <campaign-dir>/kbl/code/llm/subs/w8/w8-hw8a16-cma/submission.py w8-hw8a16-cma 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-tri-graph/submission.py w4-tri-graph 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-tri-cmancg/submission.py w4-tri-cmancg 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-tri-cro/submission.py w4-tri-cro 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-tri-cma/submission.py w4-tri-cma 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-i4pack-graph/submission.py w4-i4pack-graph 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-i4pack-cmancg/submission.py w4-i4pack-cmancg 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-i4pack-cro/submission.py w4-i4pack-cro 20
+eval quant-step-gemma3-4b-w4-b1-s128 <campaign-dir>/kbl/code/llm/subs/w4/w4-i4pack-cma/submission.py w4-i4pack-cma 20

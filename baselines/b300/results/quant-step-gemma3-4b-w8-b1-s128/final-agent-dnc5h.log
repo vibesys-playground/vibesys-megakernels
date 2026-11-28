@@ -1,0 +1,2 @@
+quant-step-gemma3-4b-w8-b1-s128: ok_provisional (20.07x GPU-event vs best available baseline)
+{"results": "/root/bl/results/quant-step-gemma3-4b-w8-b1-s128/final-agent-dnc5h.jsonl", "provisional_geomean_speedup": 20.073390589430808, "passed": 1, "total": 1}
