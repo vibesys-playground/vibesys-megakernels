@@ -8,8 +8,6 @@ With VibeSys, coding agents wrote a single-launch megakernel for one inference s
 - the final megakernel for each workload and chip;
 - the non-agent baselines, with the code and every measured variant of the design-space search on each chip.
 
-Agent transcripts and run logs are not included.
-
 ## Results
 
 p50 step latency in ms, lower is better. Both columns of a row were graded by the same trusted evaluator on the same chip. Speedup is the best non-agent baseline's time divided by the megakernel's.
